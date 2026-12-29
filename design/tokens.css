@@ -18,7 +18,8 @@
   --sans: 'PT Sans', 'Segoe UI', Arial, sans-serif;
   --print-display: Georgia, 'Times New Roman', serif;
   --print-sans: 'Segoe UI', Arial, sans-serif;
-  --title: clamp(2.1rem, 4vw, 3.15rem);
+  --title: clamp(1.8rem, 8.6vw, 2.1rem);
+  --title-wide: clamp(2.1rem, 4vw, 3.15rem);
   --h2: clamp(1.48rem, 2.55vw, 2rem);
   --stat: clamp(1.55rem, 3.2vw, 2.15rem);
   --lead: clamp(1.075rem, 1.85vw, 1.28rem);
@@ -69,6 +70,14 @@
   --bar: 19px;
   --dot: 13px;
   --num-column: 6.1rem;
+  --mobile-count: 4.8rem;
+  --medium-handle: 13.1rem;
+  --narrow-handle: 12.7rem;
+  --pair-count: 3.5rem;
+  --time-name: 10rem;
+  --small-time-name: 9rem;
+  --dialog-width: 58rem;
+  --lead-width: 93ch;
   --handle-column: 14.25rem;
   --thread-width: 1.7px;
   --time-column: 5.8rem;

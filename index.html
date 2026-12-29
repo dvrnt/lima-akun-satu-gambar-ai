@@ -217,7 +217,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   --sans: 'PT Sans', 'Segoe UI', Arial, sans-serif;
   --print-display: Georgia, 'Times New Roman', serif;
   --print-sans: 'Segoe UI', Arial, sans-serif;
-  --title: clamp(2.1rem, 4vw, 3.15rem);
+  --title: clamp(1.8rem, 8.6vw, 2.1rem);
+  --title-wide: clamp(2.1rem, 4vw, 3.15rem);
   --h2: clamp(1.48rem, 2.55vw, 2rem);
   --stat: clamp(1.55rem, 3.2vw, 2.15rem);
   --lead: clamp(1.075rem, 1.85vw, 1.28rem);
@@ -268,6 +269,14 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   --bar: 19px;
   --dot: 13px;
   --num-column: 6.1rem;
+  --mobile-count: 4.8rem;
+  --medium-handle: 13.1rem;
+  --narrow-handle: 12.7rem;
+  --pair-count: 3.5rem;
+  --time-name: 10rem;
+  --small-time-name: 9rem;
+  --dialog-width: 58rem;
+  --lead-width: 93ch;
   --handle-column: 14.25rem;
   --thread-width: 1.7px;
   --time-column: 5.8rem;
@@ -283,21 +292,21 @@ body {
   background: var(--paper);
   color: var(--ink);
   font: var(--normal) var(--body)/var(--reading) var(--sans);
-  font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
 }
 main { max-width: calc(var(--content) + 2 * var(--gutter)); margin: auto; padding: var(--xxl) var(--gutter); }
 h1, h2 { font-family: var(--display); font-weight: var(--bold); letter-spacing: var(--tracking); line-height: var(--tight); text-wrap: balance; }
-h1 { font-size: var(--title); }
+h1 { font-size: var(--title-wide); }
 h2 { font-size: var(--h2); }
 h3 { font-size: var(--label); line-height: var(--compact); }
 strong { color: var(--teal); }
 .sr, .symbols { position: absolute; inline-size: var(--hair); block-size: var(--hair); clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
 .numeric, .joined, .post-time, .handle { flex: none; white-space: nowrap; text-transform: none; }
+.numeric, .joined, .post-time, .pair-value, #lead strong { font-variant-numeric: tabular-nums; }
 .numeric { text-align: end; }
 .heading-row, .section-head, .browse, .choose { display: flex; align-items: center; gap: var(--m); }
 .heading-row, .section-head { justify-content: space-between; }
-.lead { margin-block-start: var(--m); font-size: var(--lead); max-width: 93ch; text-wrap: pretty; }
+.lead { margin-block-start: var(--m); font-size: var(--lead); max-width: var(--lead-width); text-wrap: pretty; }
 .icon { width: var(--icon); height: var(--icon); flex: none; stroke-width: var(--icon-stroke); fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
 .control, .glass {
   display: inline-flex;
@@ -388,7 +397,7 @@ blockquote { font-size: var(--label); white-space: pre-wrap; margin-top: var(--s
 .timing { padding-block: var(--m); }
 .timing figcaption { font-size: var(--lead); font-weight: var(--bold); margin-bottom: var(--sm); }
 .timing strong { color: var(--orange); }
-.time-row { display: grid; grid-template-columns: minmax(max-content, 10rem) minmax(0, 1fr) var(--time-column); align-items: center; gap: var(--m); }
+.time-row { display: grid; grid-template-columns: minmax(max-content, var(--time-name)) minmax(0, 1fr) var(--time-column); align-items: center; gap: var(--m); }
 .time-row + .time-row { border-top: var(--hair) solid var(--rule); }
 .line { height: var(--stroke); margin-inline: var(--s); background: var(--rule); }
 .elapsed { position: relative; height: 100%; background: var(--orange); }
@@ -409,7 +418,7 @@ thead { color: var(--muted); background: var(--wash); font-size: var(--small); }
 thead :nth-child(4) { width: 33%; }
 .pair-value { display: flex; align-items: center; justify-content: end; gap: var(--m); }
 .pair-track { height: var(--sm); flex: 1; }
-.pair-track + span { min-width: 3.5rem; color: var(--teal); font-weight: var(--bold); }
+.pair-track + span { min-width: var(--pair-count); color: var(--teal); font-weight: var(--bold); }
 .mobile-label { display: none; }
 .methods { margin-top: var(--xl); border-block: var(--hair) solid var(--rule); }
 summary { cursor: pointer; color: var(--link); font-size: var(--label); font-weight: var(--bold); padding: var(--m) var(--xs); }
@@ -422,7 +431,7 @@ footer { padding-top: var(--lg); }
 
 /* Native top layer keeps the full photo, close control and source caveat together. */
 body:has(dialog[open]) { overflow: hidden; }
-dialog { margin: auto; width: min(58rem, 94%); max-height: 92dvh; background: var(--paper); color: var(--ink); border: 0; border-radius: var(--soft); box-shadow: var(--raised); }
+dialog { margin: auto; width: min(var(--dialog-width), 94%); max-height: 92dvh; background: var(--paper); color: var(--ink); border: 0; border-radius: var(--soft); box-shadow: var(--raised); }
 dialog::backdrop { background-color: var(--ink); opacity: .58; }
 dialog .heading-row { position: sticky; top: 0; background: var(--paper); padding: var(--lg) var(--l); border-bottom: var(--hair) solid var(--rule); z-index: var(--near); }
 .inspection { padding: var(--l); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: var(--xl); }
@@ -432,7 +441,7 @@ code { display: block; font-size: var(--caption); }
 
 @media (max-width: 64rem) {
   .overview { grid-template-columns: 23% minmax(0, 1fr); }
-  .data-line { grid-template-columns: 13.1rem 5.2rem minmax(0, 1fr) var(--num-column); gap: var(--s); }
+  .data-line { grid-template-columns: var(--medium-handle) var(--time-column) minmax(0, 1fr) var(--num-column); gap: var(--s); }
   .person { font-size: var(--body); gap: var(--s); }
   .person img { width: var(--small-face); height: var(--small-face); }
   .legend { gap: var(--s); }
@@ -446,7 +455,7 @@ code { display: block; font-size: var(--caption); }
 @media (max-width: 54rem) {
   main { padding-block: var(--l); }
   .overview { grid-template-columns: 25% minmax(0, 1fr); }
-  .data-line { grid-template-columns: 12.7rem minmax(0, 1fr) var(--num-column); column-gap: var(--s); row-gap: 0; }
+  .data-line { grid-template-columns: var(--narrow-handle) minmax(0, 1fr) var(--num-column); column-gap: var(--s); row-gap: 0; }
   .data-line:not(.column-labels) { grid-template-rows: repeat(2, 1fr); }
   .column-labels .wide-label:nth-child(2) { display: none; }
   .data-line .person { align-self: end; position: relative; padding-inline-start: var(--face); }
@@ -474,7 +483,7 @@ code { display: block; font-size: var(--caption); }
   .fact h3 { font-size: var(--body); }
   .fact p { margin-top: 0; font-size: var(--body); line-height: var(--compact); }
   .column-labels { display: flex; gap: var(--s); justify-content: space-between; margin: var(--l) 0 var(--s); padding-block-end: var(--s); border-bottom: var(--hair) solid var(--rule); }
-  .data-line:not(.column-labels) { grid-template-columns: minmax(0, 1fr) max-content; grid-template-rows: auto auto; align-items: center; padding: var(--sm) 0 var(--sm) var(--face); row-gap: var(--xs); min-height: auto; }
+  .data-line:not(.column-labels) { grid-template-columns: minmax(0, 1fr) var(--mobile-count); grid-template-rows: auto auto; align-items: center; padding: var(--sm) 0 var(--sm) var(--face); row-gap: var(--xs); min-height: auto; }
   .data-line:not(.column-labels) + .data-line { border-top: var(--hair) solid var(--rule); }
   .data-line .person { padding: 0; }
   .person img { left: calc(-1 * var(--face)); }
@@ -493,7 +502,7 @@ code { display: block; font-size: var(--caption); }
   .choose select { flex: 1 1 auto; }
   .excerpt { padding: var(--m); }
   .time-row { grid-template-columns: auto minmax(0, 1fr) var(--time-column); gap: var(--s); }
-  .time-row .handle { min-width: 9rem; }
+  .time-row .handle { min-width: var(--small-time-name); }
   table, tbody, tr, th { display: block; }
   thead { position: absolute; width: var(--hair); height: var(--hair); overflow: hidden; clip-path: inset(50%); }
   tbody tr { padding-block: var(--sm); border-top: var(--hair) solid var(--rule); }
@@ -508,6 +517,9 @@ code { display: block; font-size: var(--caption); }
 }
 @media (max-width: 28rem) {
   header .heading-row { align-items: start; }
+  h1 { font-size: var(--title); }
+  .glass { width: var(--xl); height: var(--xl); }
+  .glass .icon { width: var(--icon-small); height: var(--icon-small); }
   .overview { padding-block-start: var(--sm); margin-top: var(--m); }
   .fact:first-child p { display: none; }
   .column-labels, .joined { font-size: var(--caption); }
@@ -578,7 +590,7 @@ code { display: block; font-size: var(--caption); }
       <div class="evidence">
         <div class="fact">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12m-7-11 3 3 5-6"/></svg>
-          <div><h3 data-en="Five identical image files">Lima berkas foto identik</h3><p data-en="The saved profile pictures match byte for byte. Each JPEG measures 640 × 640 pixels.">Kelima foto profil dalam arsip sama persis hingga setiap byte. Ukurannya 640 × 640 piksel.</p></div>
+          <div><h3 data-en="Five identical image files">Lima berkas foto identik</h3><p data-en="The saved profile pictures match byte for byte. Each JPEG measures 640 × 640 pixels.">Kelima foto profil di arsip sama persis hingga setiap byte. Ukurannya 640 × 640 piksel.</p></div>
         </div>
         <div class="fact">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3"/><circle cx="12" cy="12" r="5"/><path d="M12 11v4m0-7v.1"/></svg>
@@ -615,16 +627,16 @@ code { display: block; font-size: var(--caption); }
 
     <section aria-labelledby="pairTitle" class="story">
       <div class="section-head">
-        <h2 id="pairTitle" data-en="Compare two accounts">Perbandingan antar­akun</h2>
+        <h2 id="pairTitle" data-en="Compare two accounts">Perbandingan antarakun</h2>
         <div class="choose"><label for="reference" data-en="Reference account">Akun acuan</label><select class="control" id="reference"></select></div>
       </div>
-      <p class="explanation" data-en="A post can match several copies on the other account within 48 hours. Each combination counts as a pair, even if the text is the same.">Dalam 48 jam, satu unggahan bisa cocok dengan beberapa unggahan di akun lain. Setiap kombinasi dihitung sebagai satu pasangan meski teksnya sama.</p>
+      <p class="explanation" data-en="One shared text can produce many pairs. If one account posts it twice and the other three times, all within 48 hours, that makes six pairs.">Satu teks bisa menghasilkan banyak pasangan. Jika satu akun mengunggahnya dua kali dan akun lain tiga kali dalam rentang 48 jam, ada enam pasangan unggahan.</p>
       <table id="comparison">
         <caption class="sr" id="pairCaption" aria-live="polite"></caption>
         <thead><tr>
           <th scope="col" data-en="Other account">Akun pembanding</th>
           <th scope="col" data-en="Posts">Unggahan</th>
-          <th scope="col" data-en="Distinct shared texts">Teks sama yang unik</th>
+          <th scope="col" data-en="Distinct shared texts">Teks cocok (unik)</th>
           <th scope="col" data-en="Matched post pairs">Pasangan unggahan</th>
           <th scope="col" data-en="Shared events">Peristiwa serentak</th>
         </tr></thead>
@@ -702,12 +714,12 @@ function add(parent, tag, className = '', text = '') {
 function renderSummary() {
   const share = number(matched / total, { style: 'percent', maximumFractionDigits: 1 });
   const lead = $('lead');
-  lead.replaceChildren(tr('Kelima akun Threads ini bergabung pada April 2026. ', 'All five Threads accounts joined in April 2026. '));
+  lead.replaceChildren(tr('Kelima akun Threads ini bergabung pada April 2026. ', 'All five Threads accounts joined in April 2026. '));
   add(lead, 'strong', '', tr(`${number(matched)} dari ${number(total)} unggahan (${share})`,
                             `${number(matched)} of ${number(total)} posts (${share})`));
   lead.append(tr(' memuat teks yang sama persis dengan unggahan akun lain di kelompok ini dalam selang 48 jam.',
-                 ' matched another account’s text in this group word for word within 48 hours.'));
-  $('commonNote').textContent = tr(`Untuk ${fast} teks, selang waktu dari unggahan pertama hingga kelima tidak lebih dari lima menit.`,
+                 ' had an exact text match on another account in this group within 48 hours.'));
+  $('commonNote').textContent = tr(`Untuk ${fast} teks, unggahan pertama dan kelima berselang paling lama lima menit.`,
                                   `For ${fast} of these texts, all five accounts posted within five minutes of one another.`);
   $('scope').textContent = tr(
     `Arsip memuat ${number(total)} unggahan Threads dari ${date(extent[0])} hingga ${date(extent[1])}, berdasarkan lima berkas profil_threads_json. Sebagian riwayat tidak lengkap. Angka ini tidak mewakili seluruh Threads.`,
@@ -717,13 +729,13 @@ function renderSummary() {
 function renderPhoto() {
   const score = number(photo.hive);
   const rows = [...photo.rows].sort((a, b) => a - b).join(', ');
-  $('attribution').textContent = tr(`Skor Hive AI tercatat ${score}. Belum ada bukti yang memastikan model pembuat foto ini.`,
-                                    `The recorded Hive AI score is ${score}. The image generator has not been independently verified.`);
+  $('attribution').textContent = tr(`Skor Hive AI: ${score}. Model pembuat foto belum terverifikasi.`,
+                                    `Hive AI score: ${score}. The image generator has not been independently verified.`);
   $('workbook').textContent = tr(
     `Pada lembar Threads_Target di 20261226 - Account Analysis.xlsx, baris ${rows} mencantumkan “${photo.flag}”, model “${photo.model}” dan skor Hive AI ${score}. Ini satu foto yang sama, bukan lima deteksi independen.`,
     `In 20261226 - Account Analysis.xlsx, sheet Threads_Target, rows ${rows} list “${photo.flag}”, model “${photo.model}” and Hive AI score ${score}. This is one shared image, not five independent detections.`);
-  $('bytes').textContent = tr(`Kelima berkas di threads_images_1026 berukuran ${number(photo.bytes)} byte dan identik saat dibandingkan langsung.`,
-                              `All five images in threads_images_1026 are ${number(photo.bytes)} bytes each and match byte for byte.`);
+  $('bytes').textContent = tr(`Kelima berkas di threads_images_1026 identik, masing-masing 640 × 640 piksel dan ${number(photo.bytes)} byte.`,
+                              `All five JPEGs in threads_images_1026 match byte for byte. Each measures 640 × 640 pixels and ${number(photo.bytes)} bytes.`);
   $('sha').textContent = photo.sha256;
   $('record').textContent = tr(`Account Analysis mencatat “${photo.model}” (Gemini 3) dan skor Hive AI ${score} untuk kelima akun. Catatan itu tidak memuat sidik berkas yang diuji.`,
                                `Account Analysis lists “${photo.model}” (Gemini 3) and a Hive AI score of ${score} for all five accounts. It does not identify the tested file by hash.`);

@@ -31,12 +31,12 @@ function add(parent, tag, className = '', text = '') {
 function renderSummary() {
   const share = number(matched / total, { style: 'percent', maximumFractionDigits: 1 });
   const lead = $('lead');
-  lead.replaceChildren(tr('Kelima akun Threads ini bergabung pada April 2026. ', 'All five Threads accounts joined in April 2026. '));
+  lead.replaceChildren(tr('Kelima akun Threads ini bergabung pada April 2026. ', 'All five Threads accounts joined in April 2026. '));
   add(lead, 'strong', '', tr(`${number(matched)} dari ${number(total)} unggahan (${share})`,
                             `${number(matched)} of ${number(total)} posts (${share})`));
   lead.append(tr(' memuat teks yang sama persis dengan unggahan akun lain di kelompok ini dalam selang 48 jam.',
-                 ' matched another account’s text in this group word for word within 48 hours.'));
-  $('commonNote').textContent = tr(`Untuk ${fast} teks, selang waktu dari unggahan pertama hingga kelima tidak lebih dari lima menit.`,
+                 ' had an exact text match on another account in this group within 48 hours.'));
+  $('commonNote').textContent = tr(`Untuk ${fast} teks, unggahan pertama dan kelima berselang paling lama lima menit.`,
                                   `For ${fast} of these texts, all five accounts posted within five minutes of one another.`);
   $('scope').textContent = tr(
     `Arsip memuat ${number(total)} unggahan Threads dari ${date(extent[0])} hingga ${date(extent[1])}, berdasarkan lima berkas profil_threads_json. Sebagian riwayat tidak lengkap. Angka ini tidak mewakili seluruh Threads.`,
@@ -46,13 +46,13 @@ function renderSummary() {
 function renderPhoto() {
   const score = number(photo.hive);
   const rows = [...photo.rows].sort((a, b) => a - b).join(', ');
-  $('attribution').textContent = tr(`Skor Hive AI tercatat ${score}. Belum ada bukti yang memastikan model pembuat foto ini.`,
-                                    `The recorded Hive AI score is ${score}. The image generator has not been independently verified.`);
+  $('attribution').textContent = tr(`Skor Hive AI: ${score}. Model pembuat foto belum terverifikasi.`,
+                                    `Hive AI score: ${score}. The image generator has not been independently verified.`);
   $('workbook').textContent = tr(
     `Pada lembar Threads_Target di 20261226 - Account Analysis.xlsx, baris ${rows} mencantumkan “${photo.flag}”, model “${photo.model}” dan skor Hive AI ${score}. Ini satu foto yang sama, bukan lima deteksi independen.`,
     `In 20261226 - Account Analysis.xlsx, sheet Threads_Target, rows ${rows} list “${photo.flag}”, model “${photo.model}” and Hive AI score ${score}. This is one shared image, not five independent detections.`);
-  $('bytes').textContent = tr(`Kelima berkas di threads_images_1026 berukuran ${number(photo.bytes)} byte dan identik saat dibandingkan langsung.`,
-                              `All five images in threads_images_1026 are ${number(photo.bytes)} bytes each and match byte for byte.`);
+  $('bytes').textContent = tr(`Kelima berkas di threads_images_1026 identik, masing-masing 640 × 640 piksel dan ${number(photo.bytes)} byte.`,
+                              `All five JPEGs in threads_images_1026 match byte for byte. Each measures 640 × 640 pixels and ${number(photo.bytes)} bytes.`);
   $('sha').textContent = photo.sha256;
   $('record').textContent = tr(`Account Analysis mencatat “${photo.model}” (Gemini 3) dan skor Hive AI ${score} untuk kelima akun. Catatan itu tidak memuat sidik berkas yang diuji.`,
                                `Account Analysis lists “${photo.model}” (Gemini 3) and a Hive AI score of ${score} for all five accounts. It does not identify the tested file by hash.`);
