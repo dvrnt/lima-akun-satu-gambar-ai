@@ -41,16 +41,16 @@ def dot(x, y, r, color='teal'):
 
 
 rect(0, 0, 1080, 1350, 'paper')
-text(54, 57, 'THREADS   /   ANALISIS AKUN', 20, 'teal', 700)
-text(1026, 57, 'INTERNAL   /   TIDAK UNTUK DIPUBLIKASIKAN', 20, 'muted', 700, 'end')
+text(54, 57, 'Threads   /   Analisis akun', 22, 'teal', 700)
+text(1026, 57, 'Untuk telaah redaksi', 22, 'muted', 700, 'end')
 rect(54, 78, 972, 3, 'ink')
 text(51, 167, 'Lima akun, satu foto profil', 69, weight=700, display=True)
-text(54, 221, 'Kelima akun bergabung pada April 2026. File JPEG foto profil yang', 29)
-text(54, 260, 'tersimpan untuk tiap akun identik hingga ke setiap byte.', 29)
+text(54, 221, 'Kelima akun bergabung pada April 2026. Berkas foto profilnya identik.', 28)
+text(54, 260, 'Catatan menyebut Gemini 3, tetapi asal foto belum terverifikasi.', 28)
 
 add('<g id="akun">')
-text(396, 326, 'AKUN', 19, 'muted', 700)
-text(1026, 326, 'UNGGAHAN COCOK / TOTAL', 19, 'muted', 700, 'end')
+text(396, 326, 'Akun', 21, 'muted', 700)
+text(1026, 326, 'Unggahan cocok / total', 21, 'muted', 700, 'end')
 scale = 240 / max(a['posts'] for a in accounts)
 for row, a in enumerate(sorted(accounts, key=lambda a: -a['posts'])):
     y = 378 + row * 66
@@ -75,7 +75,7 @@ text(354, 862, 'Syarat: sedikitnya 40 karakter di luar tagar.', 22, 'muted')
 
 text(54, 953, f'{len(common)} teks dipakai kelima akun', 40, weight=700, display=True)
 text(54, 998, f'Untuk {fast} teks, selisih unggahan pertama dan terakhir tak lebih dari lima menit.', 25)
-text(54, 1045, '1 AGUSTUS 2026    /    SATU TEKS, LIMA UNGGAHAN DALAM 34 DETIK', 20, 'teal', 700)
+text(54, 1045, '1 Agustus 2026    /    Satu teks, lima unggahan dalam 34 detik (WIB)', 22, 'teal', 700)
 rect(65, 1122, 950, 3, 'thread')
 for n, item in enumerate(event):
     x = round(65 + item['delay'] * 950 / 34)
@@ -94,12 +94,12 @@ for n, item in enumerate(event):
 rect(54, 1197, 972, 2, 'ink')
 text(54, 1236, 'Kesamaan foto dan teks tidak membuktikan kelima akun dikendalikan pihak yang sama.', 22, weight=700)
 score = str(photo['hive']).replace('.', ',')
-text(54, 1271, f'Buku kerja mencantumkan Gemini 3 ({photo["model"]}) dan skor Hive AI {score}. Generator gambar', 21, 'muted')
-text(54, 1302, 'yang digunakan belum terverifikasi. Sumber: arsip Threads, 22 April hingga 4 September 2026.', 21, 'muted')
+text(54, 1271, f'Account Analysis mencatat model “{photo["model"]}” dan skor Hive AI {score} untuk foto profil.', 21, 'muted')
+text(54, 1302, 'Sumber: arsip Threads, 22 April hingga 4 September 2026, dan Account Analysis, 26 Desember 2026.', 20, 'muted')
 add('</svg>')
 
 output = ROOT / 'infografik.svg'
-output.write_text('\n'.join(svg)+'\n', encoding='utf8')
+output.write_text('\n'.join(svg)+'\n', encoding='utf8', newline='\n')
 with sync_playwright() as pw:
     browser = pw.chromium.launch()
     page = browser.new_page(viewport={'width': 1080, 'height': 1350}, device_scale_factor=2, offline=True)

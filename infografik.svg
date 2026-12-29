@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350" lang="id">
 <rect x="0" y="0" width="1080" height="1350" fill="#ffffff"/>
-<text x="54" y="57" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#057567">THREADS   /   ANALISIS AKUN</text>
-<text x="1026" y="57" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="end" fill="#465e69">INTERNAL   /   TIDAK UNTUK DIPUBLIKASIKAN</text>
+<text x="54" y="57" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#057567">Threads   /   Analisis akun</text>
+<text x="1026" y="57" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" text-anchor="end" fill="#465e69">Untuk telaah redaksi</text>
 <rect x="54" y="78" width="972" height="3" fill="#142e39"/>
 <text x="51" y="167" font-family="Georgia, 'Times New Roman', serif" font-size="69" font-weight="700" text-anchor="start" fill="#142e39">Lima akun, satu foto profil</text>
-<text x="54" y="221" font-family="'Segoe UI', Arial, sans-serif" font-size="29" font-weight="400" text-anchor="start" fill="#142e39">Kelima akun bergabung pada April 2026. File JPEG foto profil yang</text>
-<text x="54" y="260" font-family="'Segoe UI', Arial, sans-serif" font-size="29" font-weight="400" text-anchor="start" fill="#142e39">tersimpan untuk tiap akun identik hingga ke setiap byte.</text>
+<text x="54" y="221" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#142e39">Kelima akun bergabung pada April 2026. Berkas foto profilnya identik.</text>
+<text x="54" y="260" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="400" text-anchor="start" fill="#142e39">Catatan menyebut Gemini 3, tetapi asal foto belum terverifikasi.</text>
 <g id="akun">
-<text x="396" y="326" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#465e69">AKUN</text>
-<text x="1026" y="326" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" text-anchor="end" fill="#465e69">UNGGAHAN COCOK / TOTAL</text>
+<text x="396" y="326" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#465e69">Akun</text>
+<text x="1026" y="326" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="700" text-anchor="end" fill="#465e69">Unggahan cocok / total</text>
 <path d="M188 510 C322 510 302 378 374 378" fill="none" stroke="#68928d" stroke-width="2.5"/>
 <circle cx="374" cy="378" r="6" fill="#057567"/>
 <text x="396" y="386" font-family="'Segoe UI', Arial, sans-serif" font-size="23" font-weight="600" text-anchor="start" fill="#142e39">@diancahya583</text>
@@ -52,7 +52,7 @@
 <text x="354" y="862" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#465e69">Syarat: sedikitnya 40 karakter di luar tagar.</text>
 <text x="54" y="953" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" text-anchor="start" fill="#142e39">32 teks dipakai kelima akun</text>
 <text x="54" y="998" font-family="'Segoe UI', Arial, sans-serif" font-size="25" font-weight="400" text-anchor="start" fill="#142e39">Untuk 31 teks, selisih unggahan pertama dan terakhir tak lebih dari lima menit.</text>
-<text x="54" y="1045" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#057567">1 AGUSTUS 2026    /    SATU TEKS, LIMA UNGGAHAN DALAM 34 DETIK</text>
+<text x="54" y="1045" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#057567">1 Agustus 2026    /    Satu teks, lima unggahan dalam 34 detik (WIB)</text>
 <rect x="65" y="1122" width="950" height="3" fill="#68928d"/>
 <circle cx="65" cy="1123" r="8" fill="#057567"/>
 <rect x="64" y="1107" width="2" height="16" fill="#057567"/>
@@ -70,6 +70,6 @@
 <text x="1015" y="1165" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="600" text-anchor="end" fill="#142e39">09:22:34   @kadepanadia</text>
 <rect x="54" y="1197" width="972" height="2" fill="#142e39"/>
 <text x="54" y="1236" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#142e39">Kesamaan foto dan teks tidak membuktikan kelima akun dikendalikan pihak yang sama.</text>
-<text x="54" y="1271" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#465e69">Buku kerja mencantumkan Gemini 3 (gemini3) dan skor Hive AI 0,999. Generator gambar</text>
-<text x="54" y="1302" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#465e69">yang digunakan belum terverifikasi. Sumber: arsip Threads, 22 April hingga 4 September 2026.</text>
+<text x="54" y="1271" font-family="'Segoe UI', Arial, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#465e69">Account Analysis mencatat model “gemini3” dan skor Hive AI 0,999 untuk foto profil.</text>
+<text x="54" y="1302" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#465e69">Sumber: arsip Threads, 22 April hingga 4 September 2026, dan Account Analysis, 26 Desember 2026.</text>
 </svg>
