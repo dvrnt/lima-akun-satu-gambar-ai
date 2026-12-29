@@ -30,12 +30,10 @@ function add(parent, tag, className = '', text = '') {
 
 function renderSummary() {
   const share = number(matched / total, { style: 'percent', maximumFractionDigits: 1 });
-  const lead = $('lead');
-  lead.replaceChildren(tr('Kelima akun Threads ini bergabung pada April 2026. ', 'All five Threads accounts joined in April 2026. '));
-  add(lead, 'strong', '', tr(`${number(matched)} dari ${number(total)} unggahan (${share})`,
-                            `${number(matched)} of ${number(total)} posts (${share})`));
-  lead.append(tr(' memuat teks yang sama persis dengan unggahan akun lain di kelompok ini dalam selang 48 jam.',
-                 ' had an exact text match on another account in this group within 48 hours.'));
+  const summary = $('summary');
+  summary.replaceChildren();
+  add(summary, 'strong', '', tr(`${number(matched)} dari ${number(total)} unggahan (${share})`, `${number(matched)} of ${number(total)} posts (${share})`));
+  summary.append(tr(' cocok persis dengan teks akun lain di kelompok ini dalam 48 jam.', ' matched another account’s text in this group within 48 hours.'));
   $('commonNote').textContent = tr(`Untuk ${fast} teks, unggahan pertama dan kelima berselang paling lama lima menit.`,
                                   `For ${fast} of these texts, all five accounts posted within five minutes of one another.`);
   $('scope').textContent = tr(
@@ -46,8 +44,9 @@ function renderSummary() {
 function renderPhoto() {
   const score = number(photo.hive);
   const rows = [...photo.rows].sort((a, b) => a - b).join(', ');
-  $('attribution').textContent = tr(`Skor Hive AI: ${score}. Model pembuat foto belum terverifikasi.`,
-                                    `Hive AI score: ${score}. The image generator has not been independently verified.`);
+  $('attribution').replaceChildren();
+  add($('attribution'), 'b', '', 'Gemini 3');
+  add($('attribution'), 'span', '', tr('Skor Hive AI: ', 'Hive AI score: ') + score);
   $('workbook').textContent = tr(
     `Pada lembar Threads_Target di 20261226 - Account Analysis.xlsx, baris ${rows} mencantumkan “${photo.flag}”, model “${photo.model}” dan skor Hive AI ${score}. Ini satu foto yang sama, bukan lima deteksi independen.`,
     `In 20261226 - Account Analysis.xlsx, sheet Threads_Target, rows ${rows} list “${photo.flag}”, model “${photo.model}” and Hive AI score ${score}. This is one shared image, not five independent detections.`);
@@ -67,9 +66,6 @@ function renderRoster() {
   for (const row of [...accounts].sort((a, b) => b.posts - a.posts)) {
     const item = add($('roster'), 'li', 'data-line');
     const name = add(item, 'div', 'person');
-    const avatar = add(name, 'img');
-    avatar.alt = '';
-    avatar.src = $('original').src;
     add(name, 'b', 'handle', '@' + row.handle);
     const joined = add(item, 'span', 'joined');
     add(joined, 'span', 'sr', tr('Bergabung ', 'Joined '));

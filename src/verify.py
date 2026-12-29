@@ -48,7 +48,7 @@ def check_print():
     labels = [t.text for t in svg.findall('.//{*}text')]
     for a in DATA['accounts']:
         assert '@' + a['handle'] in labels and f"{a['matched']} / {a['posts']}" in labels
-    for word in ('April 2026', '98,7%', 'Gemini 3', 'belum terverifikasi', 'Hive AI 0,999', '34 detik'):
+    for word in ('April 2026', '98,7%', 'Gemini 3', 'Satu Gambar AI, Lima Akun', 'Hive AI 0,999', '34 detik'):
         assert word in ' '.join(labels), word
     image = svg.find('.//{*}image').get('{http://www.w3.org/1999/xlink}href')
     assert hashlib.sha256(base64.b64decode(image.split(',')[1])).hexdigest() == DATA['photo']['sha256']
@@ -146,12 +146,14 @@ def check_browser():
         page.on('request', lambda r: requests.append(r.url) if r.url.startswith('http') else None)
         page.goto((ROOT / 'index.html').as_uri())
         page.evaluate('document.fonts.ready')
+        assert page.locator('main img').count() == 1 and not page.locator('#roster img').count()
+        assert page.inner_text('h1') == 'Satu Gambar AI, Lima Akun'
         assert page.input_value('#reference') == '0' and page.input_value('#example') == '16'
         assert page.evaluate('Array.from(document.images).every(im=>im.naturalWidth===640 && im.src===document.querySelector("#original").src)')
         for language, score, share in [('id', '0,999', '98,7%'), ('en', '0.999', '98.7%')]:
             page.wait_for_selector(f'html[lang={language}]')
             assert score in page.inner_text('#attribution') and 'Gemini 3' in page.inner_text('.evidence')
-            assert share in page.inner_text('#lead')
+            assert share in page.inner_text('#summary')
             assert page.locator('#roster li').count() == 5
             assert all('April 2026' in s for s in page.locator('.joined').all_inner_texts())
             roster = sorted(DATA['accounts'], key=lambda a: -a['posts'])

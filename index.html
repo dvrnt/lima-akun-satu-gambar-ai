@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <meta name="referrer" content="no-referrer">
-  <title>Lima akun, satu foto profil</title>
+  <title>Satu Gambar AI, Lima Akun</title>
   <style>/* Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
@@ -302,7 +302,7 @@ h3 { font-size: var(--label); line-height: var(--compact); }
 strong { color: var(--teal); }
 .sr, .symbols { position: absolute; inline-size: var(--hair); block-size: var(--hair); clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
 .numeric, .joined, .post-time, .handle { flex: none; white-space: nowrap; text-transform: none; }
-.numeric, .joined, .post-time, .pair-value, #lead strong { font-variant-numeric: tabular-nums; }
+.numeric, .joined, .post-time, .pair-value, #summary strong { font-variant-numeric: tabular-nums; }
 .numeric { text-align: end; }
 .heading-row, .section-head, .browse, .choose { display: flex; align-items: center; gap: var(--m); }
 .heading-row, .section-head { justify-content: space-between; }
@@ -352,7 +352,7 @@ select.control { display: block; min-width: 0; max-width: 100%; padding-inline-e
   background: var(--paper);
   cursor: zoom-in;
 }
-.portrait img, .person img, .inspection img { object-fit: cover; aspect-ratio: 1; border-radius: var(--round); }
+.portrait img, .inspection img { object-fit: cover; aspect-ratio: 1; border-radius: var(--round); }
 .portrait img { width: 100%; height: auto; }
 .glass { position: absolute; bottom: 0; right: 0; border-radius: var(--round); box-shadow: var(--shadow); }
 #roster { grid-area: roster; }
@@ -370,18 +370,25 @@ select.control { display: block; min-width: 0; max-width: 100%; padding-inline-e
 .legend span::before { content: ''; width: var(--sm); height: var(--sm); background: var(--teal); border-radius: var(--tiny); }
 .legend span + span::before, .stack { background: repeating-linear-gradient(120deg, var(--slate) 0 var(--stroke), var(--rule) var(--stroke) var(--xs)); }
 .person { display: flex; align-items: center; gap: var(--sm); font-size: var(--label); }
-.person img { width: var(--face); height: var(--face); flex: none; }
 .joined { color: var(--muted); }
 .stack { height: var(--bar); }
 .fill { background: var(--teal); height: 100%; }
 .fraction { font-size: var(--label); }
 .fraction b { color: var(--teal); }
 .slash { color: var(--muted); }
-.evidence { grid-area: evidence; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: var(--lg); padding-block: var(--lg); background: var(--tint); border-radius: var(--soft); }
-.fact { display: flex; gap: var(--m); padding-inline: var(--l); }
-.fact + .fact { border-inline-start: var(--hair) solid var(--thread); }
-.fact p { margin-top: var(--xs); }
-.fact .icon { color: var(--teal); width: var(--icon-large); height: var(--icon-large); }
+.evidence { grid-area: evidence; }
+.fact h3 { color: var(--muted); font-size: var(--body); }
+.fact b, .fact span { display: block; }
+.fact b { font-size: var(--lead); color: var(--teal); }
+#summary { background: var(--tint); border-radius: var(--corner); padding: var(--sm) var(--m); margin-top: var(--m); }
+@media (min-width: 43.01rem) {
+  .overview { grid-template-areas: 'image headings' 'image roster'; position: relative; }
+  .evidence { grid-area: image; align-self: end; position: relative; width: 66%; text-align: center; }
+  .diagram { align-items: flex-start; padding-top: var(--xl); }
+  .threads { top: auto; bottom: 0; height: calc(5 * var(--row)); width: 66%; }
+  .portrait { width: 66%; max-width: var(--portrait); }
+  .person::before { content: ''; width: var(--s); height: var(--s); border-radius: var(--round); background: var(--teal); flex: none; }
+}
 
 /* One original caption and a time-aligned row per account, with ties intact. */
 .story { margin-block-start: var(--section); }
@@ -443,10 +450,8 @@ code { display: block; font-size: var(--caption); }
   .overview { grid-template-columns: 23% minmax(0, 1fr); }
   .data-line { grid-template-columns: var(--medium-handle) var(--time-column) minmax(0, 1fr) var(--num-column); gap: var(--s); }
   .person { font-size: var(--body); gap: var(--s); }
-  .person img { width: var(--small-face); height: var(--small-face); }
   .legend { gap: var(--s); }
   .legend span { gap: var(--xs); }
-  .fact { padding-inline: var(--m); gap: var(--sm); }
   .reading { gap: var(--lg); }
   .excerpt { padding: var(--lg); }
   .time-row { gap: var(--s); }
@@ -458,9 +463,8 @@ code { display: block; font-size: var(--caption); }
   .data-line { grid-template-columns: var(--narrow-handle) minmax(0, 1fr) var(--num-column); column-gap: var(--s); row-gap: 0; }
   .data-line:not(.column-labels) { grid-template-rows: repeat(2, 1fr); }
   .column-labels .wide-label:nth-child(2) { display: none; }
-  .data-line .person { align-self: end; position: relative; padding-inline-start: var(--face); }
-  .person img { position: absolute; left: 0; top: 100%; transform: translateY(-50%); }
-  .joined { grid-area: 2 / 1; align-self: start; padding-inline-start: var(--face); font-size: var(--small); }
+  .data-line .person { align-self: end; }
+  .joined { grid-area: 2 / 1; align-self: start; padding-inline-start: var(--m); font-size: var(--small); }
   .bar, .fraction { grid-row: 1 / 3; }
   .bar { grid-column: 2; }
   .fraction { grid-column: 3; }
@@ -474,23 +478,20 @@ code { display: block; font-size: var(--caption); }
 }
 @media (max-width: 43rem) {
   .overview { grid-template-columns: 27% minmax(0, 1fr); grid-template-areas: 'image evidence' 'headings headings' 'roster roster'; column-gap: var(--m); }
-  .threads, .wide-label, .fact .icon { display: none; }
+  .threads, .wide-label { display: none; }
   .portrait { width: 100%; padding: var(--stroke); }
-  .glass { right: calc(-1 * var(--s)); bottom: calc(-1 * var(--s)); }
-  .evidence { margin-top: 0; grid-template-columns: 1fr; gap: var(--s); padding-block: var(--s); background: none; }
-  .fact { padding: 0; }
-  .fact + .fact { border: 0; }
-  .fact h3 { font-size: var(--body); }
-  .fact p { margin-top: 0; font-size: var(--body); line-height: var(--compact); }
-  .column-labels { display: flex; gap: var(--s); justify-content: space-between; margin: var(--l) 0 var(--s); padding-block-end: var(--s); border-bottom: var(--hair) solid var(--rule); }
-  .data-line:not(.column-labels) { grid-template-columns: minmax(0, 1fr) var(--mobile-count); grid-template-rows: auto auto; align-items: center; padding: var(--sm) 0 var(--sm) var(--face); row-gap: var(--xs); min-height: auto; }
+  .glass { right: calc(-1 * var(--xs)); bottom: calc(-1 * var(--xs)); }
+  .evidence { align-self: center; }
+  .column-labels { display: flex; gap: var(--s); justify-content: space-between; margin: var(--m) 0 0; padding-block-end: var(--xs); border-bottom: var(--hair) solid var(--rule); }
+  .data-line:not(.column-labels) { grid-template-columns: minmax(0, 1fr) var(--mobile-count); grid-template-rows: auto auto; align-items: center; padding: var(--s) 0; row-gap: 0; min-height: auto; }
   .data-line:not(.column-labels) + .data-line { border-top: var(--hair) solid var(--rule); }
-  .data-line .person { padding: 0; }
-  .person img { left: calc(-1 * var(--face)); }
   .joined { grid-area: 1 / 2; padding: 0; align-self: center; text-align: end; }
   .bar { grid-area: 2 / 1; }
-  .stack { height: var(--sm); }
-  .fraction { grid-area: 2 / 2; font-size: var(--body); }
+  .stack { height: var(--s); }
+  .fraction { grid-area: 2 / 2; font-size: var(--small); }
+  main { padding-block: var(--m); }
+  .lead { margin-top: var(--s); font-size: var(--body); line-height: var(--compact); }
+  #summary { margin-top: var(--s); padding: var(--s) var(--sm); line-height: var(--compact); }
   .story { margin-top: var(--xl); }
   .story + .story { padding-top: var(--l); }
   .language { padding-inline: var(--s); }
@@ -521,7 +522,7 @@ code { display: block; font-size: var(--caption); }
   .glass { width: var(--xl); height: var(--xl); }
   .glass .icon { width: var(--icon-small); height: var(--icon-small); }
   .overview { padding-block-start: var(--sm); margin-top: var(--m); }
-  .fact:first-child p { display: none; }
+
   .column-labels, .joined { font-size: var(--caption); }
   .time-row { grid-template-columns: minmax(0, 1fr) var(--time-column); gap: 0; padding-block-end: var(--s); }
   .time-row .line { grid-area: 2 / 1 / 3 / -1; }
@@ -530,8 +531,7 @@ code { display: block; font-size: var(--caption); }
 @media (max-width: 22rem) {
   .overview { grid-template-columns: 25% minmax(0, 1fr); }
   .person { font-size: var(--small); }
-  .data-line:not(.column-labels) { padding-inline-start: var(--xxl); column-gap: var(--xs); }
-  .person img { left: calc(-1 * var(--xxl)); width: var(--xl); height: var(--xl); }
+  .data-line:not(.column-labels) { column-gap: var(--xs); }
   .control { padding-inline: var(--xs); }
   .legend { gap: var(--xs); }
   .column-labels { gap: var(--xs); }
@@ -559,13 +559,13 @@ code { display: block; font-size: var(--caption); }
   <main>
     <header>
       <div class="heading-row">
-        <h1 data-en="Five accounts, one profile photo">Lima akun, satu foto profil</h1>
+        <h1 data-en="One AI Image, Five Accounts">Satu Gambar AI, Lima Akun</h1>
         <button type="button" class="control language" id="language">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>
           <span id="otherLanguage" lang="en">English</span>
         </button>
       </div>
-      <p id="lead" class="lead"></p>
+      <p id="lead" class="lead" data-en="Five similar accounts used the same AI-generated image of a woman in batik and posted identical texts.">Sebuah gambar perempuan berpakaian batik buatan AI dipakai oleh lima akun serupa yang teksnya sama persis</p>
     </header>
 
     <figure aria-labelledby="overviewTitle" class="overview">
@@ -588,16 +588,11 @@ code { display: block; font-size: var(--caption); }
       </div>
       <ul id="roster"></ul>
       <div class="evidence">
-        <div class="fact">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12m-7-11 3 3 5-6"/></svg>
-          <div><h3 data-en="Five identical image files">Lima berkas foto identik</h3><p data-en="The saved profile pictures match byte for byte. Each JPEG measures 640 × 640 pixels.">Kelima foto profil di arsip sama persis hingga setiap byte. Ukurannya 640 × 640 piksel.</p></div>
-        </div>
-        <div class="fact">
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3"/><circle cx="12" cy="12" r="5"/><path d="M12 11v4m0-7v.1"/></svg>
-          <div><h3 data-en="Recorded AI model: Gemini 3">Model AI yang tercatat: Gemini 3</h3><p id="attribution"></p></div>
-        </div>
+        <div class="fact"><h3 data-en="AI detection">Deteksi AI</h3>
+          <p id="attribution"></p></div>
       </div>
     </figure>
+    <p id="summary"></p>
 
     <section aria-labelledby="commonTitle" class="story">
       <div class="section-head">
@@ -713,12 +708,10 @@ function add(parent, tag, className = '', text = '') {
 
 function renderSummary() {
   const share = number(matched / total, { style: 'percent', maximumFractionDigits: 1 });
-  const lead = $('lead');
-  lead.replaceChildren(tr('Kelima akun Threads ini bergabung pada April 2026. ', 'All five Threads accounts joined in April 2026. '));
-  add(lead, 'strong', '', tr(`${number(matched)} dari ${number(total)} unggahan (${share})`,
-                            `${number(matched)} of ${number(total)} posts (${share})`));
-  lead.append(tr(' memuat teks yang sama persis dengan unggahan akun lain di kelompok ini dalam selang 48 jam.',
-                 ' had an exact text match on another account in this group within 48 hours.'));
+  const summary = $('summary');
+  summary.replaceChildren();
+  add(summary, 'strong', '', tr(`${number(matched)} dari ${number(total)} unggahan (${share})`, `${number(matched)} of ${number(total)} posts (${share})`));
+  summary.append(tr(' cocok persis dengan teks akun lain di kelompok ini dalam 48 jam.', ' matched another account’s text in this group within 48 hours.'));
   $('commonNote').textContent = tr(`Untuk ${fast} teks, unggahan pertama dan kelima berselang paling lama lima menit.`,
                                   `For ${fast} of these texts, all five accounts posted within five minutes of one another.`);
   $('scope').textContent = tr(
@@ -729,8 +722,9 @@ function renderSummary() {
 function renderPhoto() {
   const score = number(photo.hive);
   const rows = [...photo.rows].sort((a, b) => a - b).join(', ');
-  $('attribution').textContent = tr(`Skor Hive AI: ${score}. Model pembuat foto belum terverifikasi.`,
-                                    `Hive AI score: ${score}. The image generator has not been independently verified.`);
+  $('attribution').replaceChildren();
+  add($('attribution'), 'b', '', 'Gemini 3');
+  add($('attribution'), 'span', '', tr('Skor Hive AI: ', 'Hive AI score: ') + score);
   $('workbook').textContent = tr(
     `Pada lembar Threads_Target di 20261226 - Account Analysis.xlsx, baris ${rows} mencantumkan “${photo.flag}”, model “${photo.model}” dan skor Hive AI ${score}. Ini satu foto yang sama, bukan lima deteksi independen.`,
     `In 20261226 - Account Analysis.xlsx, sheet Threads_Target, rows ${rows} list “${photo.flag}”, model “${photo.model}” and Hive AI score ${score}. This is one shared image, not five independent detections.`);
@@ -750,9 +744,6 @@ function renderRoster() {
   for (const row of [...accounts].sort((a, b) => b.posts - a.posts)) {
     const item = add($('roster'), 'li', 'data-line');
     const name = add(item, 'div', 'person');
-    const avatar = add(name, 'img');
-    avatar.alt = '';
-    avatar.src = $('original').src;
     add(name, 'b', 'handle', '@' + row.handle);
     const joined = add(item, 'span', 'joined');
     add(joined, 'span', 'sr', tr('Bergabung ', 'Joined '));
