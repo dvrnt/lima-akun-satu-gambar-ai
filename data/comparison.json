@@ -1,0 +1,1279 @@
+{
+  "accounts": [
+    {
+      "handle": "mumaistiyah",
+      "joined": "2026-04",
+      "posts": 600,
+      "matched": 589
+    },
+    {
+      "handle": "diancahya583",
+      "joined": "2026-04",
+      "posts": 730,
+      "matched": 722
+    },
+    {
+      "handle": "fadzillacandrasari",
+      "joined": "2026-04",
+      "posts": 570,
+      "matched": 565
+    },
+    {
+      "handle": "jalanbersama889",
+      "joined": "2026-04",
+      "posts": 318,
+      "matched": 313
+    },
+    {
+      "handle": "kadepanadia",
+      "joined": "2026-04",
+      "posts": 74,
+      "matched": 73
+    }
+  ],
+  "extent": [
+    "2026-04-22",
+    "2026-09-04"
+  ],
+  "photo": {
+    "sha256": "b42927b1949407cb8873dcc7bc5591ea3fbc3343874268123b86ce6f9c84fe7a",
+    "bytes": 76079,
+    "previousHash": "c1f1771d4e270e35e751c07dcff89a6994943cd949eeafdc088bb173469c6955",
+    "flag": "DETECTED",
+    "model": "gemini3",
+    "hive": 0.999,
+    "rows": [
+      488,
+      203,
+      244,
+      358,
+      384
+    ]
+  },
+  "pairs": [
+    {
+      "a": 0,
+      "b": 1,
+      "pairs": 21484,
+      "texts": 106,
+      "events": 3
+    },
+    {
+      "a": 0,
+      "b": 2,
+      "pairs": 13445,
+      "texts": 77,
+      "events": 0
+    },
+    {
+      "a": 0,
+      "b": 3,
+      "pairs": 5751,
+      "texts": 73,
+      "events": 10
+    },
+    {
+      "a": 0,
+      "b": 4,
+      "pairs": 58,
+      "texts": 58,
+      "events": 3
+    },
+    {
+      "a": 1,
+      "b": 2,
+      "pairs": 16798,
+      "texts": 98,
+      "events": 8
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "pairs": 3851,
+      "texts": 89,
+      "events": 6
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "pairs": 63,
+      "texts": 63,
+      "events": 3
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "pairs": 10295,
+      "texts": 116,
+      "events": 10
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "pairs": 45,
+      "texts": 45,
+      "events": 9
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "pairs": 45,
+      "texts": 45,
+      "events": 4
+    }
+  ],
+  "common": [
+    {
+      "date": "2026-07-13",
+      "text": "Gambar ini bicara keras: Presiden berdiri tegak dengan kepalan tangan, tiga sosok berseragam oranye bertuliskan \"KORUPTOR\" dirantai di belakangnya. Pesannya jelas — hukum berlaku untuk semua, tanpa tebang pilih. Tegas, adil, berani, bersama. Kalau kamu setuju koruptor tidak boleh dibiarkan bebas, share sekarang dan tunjukkan sikapmu!\n\nDukungPresidenLawanKorupsi #BersihBersihKoruptor #PresidenTidakTebangPilih #JagaIndonesia #AirUntukMasaDepan",
+      "items": [
+        {
+          "account": 1,
+          "time": "18:58:03",
+          "code": "Dau3HirEipA",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "18:58:12",
+          "code": "Dau3IXHjN8F",
+          "delay": 9
+        },
+        {
+          "account": 3,
+          "time": "18:58:39",
+          "code": "Dau3L3YCYLJ",
+          "delay": 36
+        },
+        {
+          "account": 2,
+          "time": "18:59:03",
+          "code": "Dau3QEDlnSC",
+          "delay": 60
+        },
+        {
+          "account": 4,
+          "time": "18:59:36",
+          "code": "Dau3S0HiBP3",
+          "delay": 93
+        }
+      ]
+    },
+    {
+      "date": "2026-07-17",
+      "text": "Satu pesan tegas dari Istana — proses hukum jalan, stabilitas ekonomi dan lapangan kerja tetap dijaga. Di balik mikrofon yang berjejer dan grafik pertumbuhan yang tampil di layar, ada komitmen nyata: ketenangan pasar bukan sekadar angka, tapi penentu pendapatan keluarga dan kesempatan kerja rakyat. Kepastian hukum dan ekonomi stabil bersama-sama menjadikan Indonesia tujuan investasi yang dipercaya. Setuju? Tulis pendapatmu di kolom komentar.\n\nJagaIndonesia #EkonomiTetapKuat #InvestasiIndonesia",
+      "items": [
+        {
+          "account": 0,
+          "time": "19:32:34",
+          "code": "Da5ORNzjvOv",
+          "delay": 0
+        },
+        {
+          "account": 4,
+          "time": "19:32:40",
+          "code": "Da5OQ-XDtfn",
+          "delay": 6
+        },
+        {
+          "account": 3,
+          "time": "19:33:39",
+          "code": "Da5OYE3jkg1",
+          "delay": 65
+        },
+        {
+          "account": 1,
+          "time": "19:33:44",
+          "code": "Da5OYmNjmOW",
+          "delay": 70
+        },
+        {
+          "account": 2,
+          "time": "19:33:52",
+          "code": "Da5OZmtks05",
+          "delay": 78
+        }
+      ]
+    },
+    {
+      "date": "2026-07-18",
+      "text": "Sering dengar \"utang negara besar\" tapi jarang dengar bahwa pembayarannya juga tertib dan terukur? Infografis ini menjelaskan tiga poin penting: bunga dibayar sesuai jadwal, kepercayaan pasar tetap terjaga, dan disiplin kontrak justru menekan biaya pembiayaan ke depan. Pengelolaan fiskal yang hati-hati seperti ini yang bikin investor tetap percaya pada Indonesia. Setuju atau ada yang mau didiskusikan?\n\nJagaIndonesia #APBNSehat",
+      "items": [
+        {
+          "account": 3,
+          "time": "11:21:41",
+          "code": "Da663nJAatQ",
+          "delay": 0
+        },
+        {
+          "account": 4,
+          "time": "11:21:41",
+          "code": "Da663lsm5Hp",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "11:21:48",
+          "code": "Da663-jglZ_",
+          "delay": 7
+        },
+        {
+          "account": 2,
+          "time": "11:22:09",
+          "code": "Da667E-jf6z",
+          "delay": 28
+        },
+        {
+          "account": 1,
+          "time": "11:23:12",
+          "code": "Da67C7bETCB",
+          "delay": 91
+        }
+      ]
+    },
+    {
+      "date": "2026-07-19",
+      "text": "Panen serentak di 43 titik itu bukan angka kecil. Presiden Prabowo memimpin langsung dari lahan tebu Kabupaten Malang, sementara panen padi dan kedelai berlangsung bersamaan di berbagai daerah dengan pendampingan TNI AD, AL, dan AU. Koordinasi lintas wilayah sekelas ini menunjukkan keseriusan pemerintah memperkuat produksi tiga komoditas strategis sekaligus. Kamu di daerah mana? Ada nggak lokasi panen yang dekat dari tempatmu?\n\nJagaIndonesia #KetahananPangan #PanenRaya #Prabowo #Indonesia",
+      "items": [
+        {
+          "account": 1,
+          "time": "10:44:53",
+          "code": "Da9bdExCYk7",
+          "delay": 0
+        },
+        {
+          "account": 2,
+          "time": "10:44:54",
+          "code": "Da9bc9GGeQA",
+          "delay": 1
+        },
+        {
+          "account": 0,
+          "time": "10:45:22",
+          "code": "Da9bgekFcxN",
+          "delay": 29
+        },
+        {
+          "account": 3,
+          "time": "10:45:22",
+          "code": "Da9bghhk3Mx",
+          "delay": 29
+        },
+        {
+          "account": 4,
+          "time": "10:46:19",
+          "code": "Da9bnhciU4M",
+          "delay": 86
+        }
+      ]
+    },
+    {
+      "date": "2026-07-20",
+      "text": "Infografis ini bilang semuanya dengan gamblang: korupsi sama dengan merampok hak rakyat. Jalan rusak, bantuan sosial yang menyusut, fasilitas publik terbengkalai, semuanya adalah dampak nyata ketika uang negara disalahgunakan. Presiden Prabowo sudah kasih ultimatum tegas, sekarang giliran kita ikut awasi pejabat di daerah masing-masing dan berani laporkan kalau ada penyimpangan. Kamu sudah siap jadi bagian dari pengawasan ini?\n\nJagaIndonesia #LawanKorupsi #BersamaBerantasKorupsi",
+      "items": [
+        {
+          "account": 3,
+          "time": "11:09:24",
+          "code": "DbADDhQjjQw",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "11:09:25",
+          "code": "DbADDjTjzha",
+          "delay": 1
+        },
+        {
+          "account": 4,
+          "time": "11:09:50",
+          "code": "DbADGtoDRvO",
+          "delay": 26
+        },
+        {
+          "account": 2,
+          "time": "11:10:29",
+          "code": "DbADLZOjm_-",
+          "delay": 65
+        },
+        {
+          "account": 1,
+          "time": "11:10:32",
+          "code": "DbADLe2CKkh",
+          "delay": 68
+        }
+      ]
+    },
+    {
+      "date": "2026-07-21",
+      "text": "Klaim Hotman Paris soal Febri ramai diperbincangkan, tapi satu hal yang tidak boleh kita lupakan: penilaian aparat hukum bukan urusan opini tokoh terkenal. Foto gedung Kejaksaan Agung berlatar merah putih dan jaksa yang tekun menelaah berkas adalah pengingat bahwa proses hukum berjalan di atas fakta dan transparansi, bukan kedekatan personal dengan kekuasaan. Institusi yang kuat justru terbukti dari konsistensinya menjaga jarak dari tekanan luar.\n\nHukumBerintegritas #LawanKorupsi",
+      "items": [
+        {
+          "account": 1,
+          "time": "16:05:29",
+          "code": "DbDJu59Dt5t",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "16:05:30",
+          "code": "DbDJvHVDJLb",
+          "delay": 1
+        },
+        {
+          "account": 2,
+          "time": "16:05:32",
+          "code": "DbDJvPLD001",
+          "delay": 3
+        },
+        {
+          "account": 4,
+          "time": "16:05:40",
+          "code": "DbDJvwPgjCe",
+          "delay": 11
+        },
+        {
+          "account": 3,
+          "time": "16:06:01",
+          "code": "DbDJyxUjEjA",
+          "delay": 32
+        }
+      ]
+    },
+    {
+      "date": "2026-07-22",
+      "text": "Di foto ini Presiden Prabowo terlihat serius di meja kepresidenan, dan pesannya jelas — tidak ada toleransi terhadap penyelewengan, siapapun pelakunya. Penindakan konsisten justru yang memperkuat disiplin birokrasi dan memastikan anggaran negara tidak bocor sebelum menyentuh kepentingan rakyat. Menurut kamu, langkah ini sudah cukup atau masih perlu diperkuat lagi?\n\nLawanKorupsi #AkuntabilitasPemerintah #UangRakyat",
+      "items": [
+        {
+          "account": 0,
+          "time": "13:48:49",
+          "code": "DbFe48mjaqH",
+          "delay": 0
+        },
+        {
+          "account": 2,
+          "time": "13:48:51",
+          "code": "DbFe48HHNjs",
+          "delay": 2
+        },
+        {
+          "account": 3,
+          "time": "13:49:20",
+          "code": "DbFe8s5jIfv",
+          "delay": 31
+        },
+        {
+          "account": 1,
+          "time": "13:49:58",
+          "code": "DbFfBMNDsrE",
+          "delay": 69
+        },
+        {
+          "account": 4,
+          "time": "13:50:02",
+          "code": "DbFfBa4il8q",
+          "delay": 73
+        }
+      ]
+    },
+    {
+      "date": "2026-07-23",
+      "text": "Bosan dengar janji? Poster ini jawab langsung: 20 bulan, 108 persoalan bangsa mulai ditangani. MBG jalan, Satgas PHK aktif, layanan publik dibenahi, koruptor ditindak. Presiden Prabowo sendiri menegaskan pemerintah tidak boleh berhenti di sini. Kamu setuju nggak kalau transparansi seperti ini harus terus dilakukan? Reply sekarang.\n\nJagaIndonesia #KerjaNyata #20BulanBukti",
+      "items": [
+        {
+          "account": 1,
+          "time": "12:40:13",
+          "code": "DbH71U4DOZl",
+          "delay": 0
+        },
+        {
+          "account": 2,
+          "time": "12:40:14",
+          "code": "DbH71YpCSyx",
+          "delay": 1
+        },
+        {
+          "account": 0,
+          "time": "12:40:43",
+          "code": "DbH746pAfqu",
+          "delay": 30
+        },
+        {
+          "account": 3,
+          "time": "12:40:43",
+          "code": "DbH746lgGi9",
+          "delay": 30
+        },
+        {
+          "account": 4,
+          "time": "12:41:43",
+          "code": "DbH8AJQH10O",
+          "delay": 90
+        }
+      ]
+    },
+    {
+      "date": "2026-07-23",
+      "text": "Capek dengar janji yang cuma jadi wacana? Gambar ini merangkum 20 bulan kerja nyata: MBG untuk gizi anak, Satgas PHK untuk buruh, birokrasi yang dipangkas, dan korupsi yang ditindak tegas. 108 persoalan bangsa bukan angka kecil, tapi penanganannya sudah dimulai bertahap. Menurutmu, program mana yang paling terasa dampaknya di sekitarmu? Komen di bawah.\n\nJagaIndonesia #KerjaNyata",
+      "items": [
+        {
+          "account": 3,
+          "time": "16:24:13",
+          "code": "DbIVd5UDVD_",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "16:24:44",
+          "code": "DbIVhrSCWWu",
+          "delay": 31
+        },
+        {
+          "account": 1,
+          "time": "16:24:44",
+          "code": "DbIVhowlf0i",
+          "delay": 31
+        },
+        {
+          "account": 2,
+          "time": "16:25:13",
+          "code": "DbIVlMjmBpP",
+          "delay": 60
+        },
+        {
+          "account": 4,
+          "time": "16:25:15",
+          "code": "DbIVlVqjhOC",
+          "delay": 62
+        }
+      ]
+    },
+    {
+      "date": "2026-07-24",
+      "text": "Satu hal yang tidak berubah meski pimpinan BGN berganti: piring makan bergizi di depan anak-anak sekolah kita. Kepemimpinan baru justru hadir untuk memperbaiki kendala pelaksanaan yang masih ada, bukan menghentikan program. BGN tetap berkomitmen, sehat hari ini, kuat esok hari. Kamu punya pertanyaan soal program MBG? Tanya langsung di sini!\n\nJagaIndonesia #MBGBerkelanjutan #MBG",
+      "items": [
+        {
+          "account": 2,
+          "time": "14:15:50",
+          "code": "DbKrkPwCTFU",
+          "delay": 0
+        },
+        {
+          "account": 4,
+          "time": "14:16:16",
+          "code": "DbKrntjEe5K",
+          "delay": 26
+        },
+        {
+          "account": 3,
+          "time": "14:16:19",
+          "code": "DbKrn2_l6ks",
+          "delay": 29
+        },
+        {
+          "account": 0,
+          "time": "14:16:50",
+          "code": "DbKrrwyEd_T",
+          "delay": 60
+        },
+        {
+          "account": 1,
+          "time": "14:16:54",
+          "code": "DbKrsKLH6dy",
+          "delay": 64
+        }
+      ]
+    },
+    {
+      "date": "2026-07-25",
+      "text": "Pergantian kepala BGN disertai penguatan pengawasan — bukan hanya soal orang baru, tapi soal sistem yang makin solid. Dari dapur produksi hingga checklist anggaran, setiap titik distribusi makanan bergizi kini diawasi lebih ketat. MBG dirancang untuk bertahan dan berkembang lewat prosedur, bukan bergantung pada satu figur. Kamu percaya sistem pengawasan seperti ini bisa bikin program gizi makin tepat sasaran? Diskusi yuk!\n\nJagaIndonesia #MBGTepatSasaran #BGN",
+      "items": [
+        {
+          "account": 1,
+          "time": "10:24:48",
+          "code": "DbM17RIFVki",
+          "delay": 0
+        },
+        {
+          "account": 4,
+          "time": "10:24:48",
+          "code": "DbM17NRCWkg",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "10:25:17",
+          "code": "DbM1-t2jeGs",
+          "delay": 29
+        },
+        {
+          "account": 3,
+          "time": "10:25:18",
+          "code": "DbM1-uskjOf",
+          "delay": 30
+        },
+        {
+          "account": 2,
+          "time": "10:25:48",
+          "code": "DbM2CnCgOTe",
+          "delay": 60
+        }
+      ]
+    },
+    {
+      "date": "2026-07-26",
+      "text": "Kilang Kasim kirim 4.600 KL, Kilang Plaju kirim 8.230 KL — total 12.830 kiloliter B50 langsung meluncur ke SPBU seluruh Indonesia. Distribusi perdana ini membuktikan rantai pasok biodiesel kita benar-benar siap, bukan cuma di atas kertas. Sawit lokal kini jadi tulang punggung energi transportasi nasional. Menurutmu, langkah ini cukup signifikan untuk kurangi impor BBM? Share pendapatmu!\n\nB50 #EnergiNasional #JagaIndonesia #EnergiMandiri",
+      "items": [
+        {
+          "account": 4,
+          "time": "12:39:48",
+          "code": "DbPqK7IjWyt",
+          "delay": 0
+        },
+        {
+          "account": 2,
+          "time": "12:39:49",
+          "code": "DbPqK9WFui3",
+          "delay": 1
+        },
+        {
+          "account": 1,
+          "time": "12:40:19",
+          "code": "DbPqOwNjQFA",
+          "delay": 31
+        },
+        {
+          "account": 0,
+          "time": "12:41:16",
+          "code": "DbPqVg_lFPX",
+          "delay": 88
+        },
+        {
+          "account": 3,
+          "time": "12:41:17",
+          "code": "DbPqVuPD3mu",
+          "delay": 89
+        }
+      ]
+    },
+    {
+      "date": "2026-07-27",
+      "text": "Selama ini tembaga kita dikirim keluar, nilainya dinikmati orang lain. Sekarang ceritanya beda — Smelter AMMAN di Sumbawa Barat sudah beroperasi, mineral diolah di sini, nilai ekonominya tinggal di sini. Hilirisasi bukan slogan, ini fakta yang berdiri kokoh di tanah NTB. Kamu setuju kebijakan ini diperluas ke komoditas lain?\n\nJagaIndonesia #Hilirisasi #EkonomiNasional",
+      "items": [
+        {
+          "account": 3,
+          "time": "09:22:23",
+          "code": "DbR4X6JjtDH",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "09:22:24",
+          "code": "DbR4X1UkcGs",
+          "delay": 1
+        },
+        {
+          "account": 4,
+          "time": "09:22:24",
+          "code": "DbR4Xz6EY5f",
+          "delay": 1
+        },
+        {
+          "account": 2,
+          "time": "09:22:53",
+          "code": "DbR4baIj5nU",
+          "delay": 30
+        },
+        {
+          "account": 1,
+          "time": "09:23:51",
+          "code": "DbR4ikejTrY",
+          "delay": 88
+        }
+      ]
+    },
+    {
+      "date": "2026-07-28",
+      "text": "Papan harga di SPBU itu jujur: Pertalite masih Rp10.000/liter. Sementara harga minyak global naik, APBN bekerja diam-diam menanggung selisihnya agar daya beli rumah tangga tidak anjlok dan pertumbuhan ekonomi tidak melambat. Kebijakan ini nyata, bukan sekadar angka di papan. Menurut kamu, stabilitas harga BBM ini terasa dampaknya di kehidupan sehari-hari? Cerita di kolom reply!\n\nJagaIndonesia #BBMSubsidi #APBN",
+      "items": [
+        {
+          "account": 3,
+          "time": "08:34:59",
+          "code": "DbUXu8Fiktd",
+          "delay": 0
+        },
+        {
+          "account": 2,
+          "time": "08:35:24",
+          "code": "DbUXya6Ef3_",
+          "delay": 25
+        },
+        {
+          "account": 4,
+          "time": "08:35:25",
+          "code": "DbUXyowEnMx",
+          "delay": 26
+        },
+        {
+          "account": 1,
+          "time": "08:35:54",
+          "code": "DbUX2OMgZg-",
+          "delay": 55
+        },
+        {
+          "account": 0,
+          "time": "08:36:24",
+          "code": "DbUX54mkeuW",
+          "delay": 85
+        }
+      ]
+    },
+    {
+      "date": "2026-07-29",
+      "text": "BI ganti pimpinan, tapi rupiah tetap dijaga ketat. Perry Warjiyo resmi mundur 25 Juli 2026, dan dalam hitungan cepat Destry Damayanti ditunjuk Plt Gubernur oleh Dewan Gubernur BI. Koordinasi dengan pemerintah memastikan tidak ada kekosongan kendali atas stabilitas nilai tukar dan sistem pembayaran nasional. Kamu punya pertanyaan soal transisi ini? Reply di sini!\n\nJagaIndonesia #EkonomiStabil #BI",
+      "items": [
+        {
+          "account": 2,
+          "time": "10:24:05",
+          "code": "DbXJB6jkUlT",
+          "delay": 0
+        },
+        {
+          "account": 1,
+          "time": "10:24:09",
+          "code": "DbXJB80jwet",
+          "delay": 4
+        },
+        {
+          "account": 3,
+          "time": "10:24:36",
+          "code": "DbXJFX4FN2c",
+          "delay": 31
+        },
+        {
+          "account": 4,
+          "time": "10:24:38",
+          "code": "DbXJFSbk9Vs",
+          "delay": 33
+        },
+        {
+          "account": 0,
+          "time": "10:25:14",
+          "code": "DbXJJdQAlB4",
+          "delay": 69
+        }
+      ]
+    },
+    {
+      "date": "2026-07-30",
+      "text": "Presiden menjawab protes wartawan bukan dengan konfrontasi, tapi dengan salam yang diminta untuk ditulis dan disampaikan secara terbuka. Pilihan komunikasi hangat ini justru lebih kuat dari sekadar pernyataan resmi — ia memutus eskalasi sebelum melebar. Pemerintah butuh kritik cerdas, pers butuh ruang yang sehat. Dua-duanya penting untuk demokrasi yang berfungsi.\n\nJagaIndonesia #PersBersamaBangsa #Dialog",
+      "items": [
+        {
+          "account": 2,
+          "time": "08:05:04",
+          "code": "DbZd6IclQay",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "08:05:34",
+          "code": "DbZd91KjzH9",
+          "delay": 30
+        },
+        {
+          "account": 4,
+          "time": "08:05:34",
+          "code": "DbZd9sMmhAH",
+          "delay": 30
+        },
+        {
+          "account": 3,
+          "time": "08:05:39",
+          "code": "DbZd9_YgkOO",
+          "delay": 35
+        },
+        {
+          "account": 1,
+          "time": "08:06:05",
+          "code": "DbZeBfzm5yN",
+          "delay": 61
+        }
+      ]
+    },
+    {
+      "date": "2026-08-01",
+      "text": "Sistem insentif berjenjang ini cerdas, bukan cuma kota juara satu yang diuntungkan. Lima kota terbaik dapat Rp20 miliar, dan kelompok berikutnya tetap dapat Rp10 miliar untuk upgrade pengelolaan sampah dan ruang publik. Artinya lebih banyak daerah termotivasi berbenah sungguh-sungguh. Menurutmu kota mana yang paling layak dapat insentif ini?\n\nJagaIndonesia #KotaBersih #KompetisiPositif",
+      "items": [
+        {
+          "account": 2,
+          "time": "09:22:00",
+          "code": "DbewTRWgQwX",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "09:22:04",
+          "code": "DbewT2rFa76",
+          "delay": 4
+        },
+        {
+          "account": 1,
+          "time": "09:22:27",
+          "code": "DbewWxtjRTS",
+          "delay": 27
+        },
+        {
+          "account": 3,
+          "time": "09:22:34",
+          "code": "DbewXZBjrax",
+          "delay": 34
+        },
+        {
+          "account": 4,
+          "time": "09:22:34",
+          "code": "DbewXftjlpl",
+          "delay": 34
+        }
+      ]
+    },
+    {
+      "date": "2026-08-02",
+      "text": "Grafik candlestick hijau di layar IDX itu bukan sekadar angka — rupiah sudah menguat ke Rp18.022 per dolar dan harga minyak mereda sejak ketegangan Timur Tengah mulai turun. Kombinasi dua faktor ini yang bikin investor bisa menyusun keputusan lebih tenang dan terukur. Kamu lagi mantau saham apa sekarang? Komen di bawah, yuk diskusi!\n\nJagaIndonesia #EkonomiIndonesia #IHSG #Saham #EkonomiKuat",
+      "items": [
+        {
+          "account": 0,
+          "time": "10:30:12",
+          "code": "Dbhc528FJRJ",
+          "delay": 0
+        },
+        {
+          "account": 3,
+          "time": "10:30:12",
+          "code": "Dbhc5zVj-Of",
+          "delay": 0
+        },
+        {
+          "account": 1,
+          "time": "10:30:39",
+          "code": "Dbhc9F1AR3g",
+          "delay": 27
+        },
+        {
+          "account": 2,
+          "time": "10:30:40",
+          "code": "Dbhc9KqCWky",
+          "delay": 28
+        },
+        {
+          "account": 4,
+          "time": "10:30:48",
+          "code": "Dbhc-FpjiB9",
+          "delay": 36
+        }
+      ]
+    },
+    {
+      "date": "2026-08-03",
+      "text": "Yang luar biasa bukan soal survei turunnya, tapi respons Istana yang langsung evaluasi tanpa denial. Infografis ini merangkum sikap itu dalam satu alur sederhana: alarm dari rakyat diubah jadi perbaikan pelayanan. Kalau pemimpin mau mendengar, kritik justru jadi bahan bakar kemajuan. Setuju atau punya pandangan lain? Reply di sini!\n\nJagaIndonesia #KerjaUntukRakyat #Evaluasi",
+      "items": [
+        {
+          "account": 2,
+          "time": "15:13:01",
+          "code": "DbkiD4XD-UR",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "15:13:02",
+          "code": "DbkiEQlDLNQ",
+          "delay": 1
+        },
+        {
+          "account": 4,
+          "time": "15:13:04",
+          "code": "DbkiEXdFS_f",
+          "delay": 3
+        },
+        {
+          "account": 1,
+          "time": "15:13:10",
+          "code": "DbkiE6fE2Yw",
+          "delay": 9
+        },
+        {
+          "account": 3,
+          "time": "15:14:30",
+          "code": "DbkiO7cDiLe",
+          "delay": 89
+        }
+      ]
+    },
+    {
+      "date": "2026-08-08",
+      "text": "Pemerintah gerak cepat investigasi makalah MBG yang mencatut nama Presiden Prabowo tanpa proses yang jelas. Ini bukan lebay, ini standar minimum: nama institusi negara tidak boleh dibawa sembarangan. Verifikasi dokumen adalah bentuk kerja nyata menjaga kepercayaan publik. Kamu pikir langkah ini perlu atau justru berlebihan? Drop opinimu.\n\nJagaIndonesia #KerjaNyata #Transparansi",
+      "items": [
+        {
+          "account": 4,
+          "time": "15:42:44",
+          "code": "DbxdcAujOLa",
+          "delay": 0
+        },
+        {
+          "account": 1,
+          "time": "15:42:46",
+          "code": "DbxdcQgnGOT",
+          "delay": 2
+        },
+        {
+          "account": 3,
+          "time": "15:42:48",
+          "code": "DbxdcMwiliv",
+          "delay": 4
+        },
+        {
+          "account": 2,
+          "time": "15:42:49",
+          "code": "DbxdcLTCIaP",
+          "delay": 5
+        },
+        {
+          "account": 0,
+          "time": "15:43:54",
+          "code": "DbxdklbDmbY",
+          "delay": 70
+        }
+      ]
+    },
+    {
+      "date": "2026-08-10",
+      "text": "Angka-angka di infografis ini bukan sekadar statistik — 1.021 koperasi sudah beroperasi dan jadi lokasi awal penempatan manajer, 3.558 masih dalam tahap pembangunan, dan semuanya menuju target 35.872 gedung yang mulai operasi September 2026. Dirut Agrinas langsung bilang: para manajer yang sudah dilatih akan segera di-deploy ke tempat yang siap operasi. Menurutmu, desa mana yang paling butuh Kopdes ini duluan?\n\nJagaIndonesia #KopdesBerdaya",
+      "items": [
+        {
+          "account": 3,
+          "time": "12:51:37",
+          "code": "Db2Tcf6AdXs",
+          "delay": 0
+        },
+        {
+          "account": 2,
+          "time": "12:51:42",
+          "code": "Db2TctfCkoh",
+          "delay": 5
+        },
+        {
+          "account": 4,
+          "time": "12:52:04",
+          "code": "Db2Tf58j8Rt",
+          "delay": 27
+        },
+        {
+          "account": 1,
+          "time": "12:52:12",
+          "code": "Db2TgaiCOvU",
+          "delay": 35
+        },
+        {
+          "account": 0,
+          "time": "12:52:37",
+          "code": "Db2TjwnD0u8",
+          "delay": 60
+        }
+      ]
+    },
+    {
+      "date": "2026-08-13",
+      "text": "\"Data terbuka menggantikan pembisik.\" Kalimat di infografis ini bukan sekadar slogan — keputusan negara dibuat dari data BPS, laporan resmi kementerian, dan keluhan langsung dari masyarakat. Gaya komunikasi pun terus diperbaiki agar program negara dipahami semua lapisan. Menurut kamu, cara mana yang paling efektif menyampaikan aspirasi ke pemerintah?\n\nJagaIndonesia #KebijakanBerbasisData #Evaluasi",
+      "items": [
+        {
+          "account": 3,
+          "time": "16:02:37",
+          "code": "Db-XsHYDH-x",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "16:02:59",
+          "code": "Db-Xv41jDUr",
+          "delay": 22
+        },
+        {
+          "account": 4,
+          "time": "16:03:08",
+          "code": "Db-Xv0JD_v6",
+          "delay": 31
+        },
+        {
+          "account": 1,
+          "time": "16:03:11",
+          "code": "Db-XwRRDYoJ",
+          "delay": 34
+        },
+        {
+          "account": 2,
+          "time": "16:03:45",
+          "code": "Db-X0QPkiVL",
+          "delay": 68
+        }
+      ]
+    },
+    {
+      "date": "2026-08-17",
+      "text": "Serius deh, upload video lewat Telegram itu salah satu cara paling efisien yang sering diabaikan. Nggak ada batas kualitas yang dipotong, file sampai dalam bentuk aslinya. Cocok banget buat kamu yang sering kirim footage atau dokumen kerja. Kamu tim Telegram atau masih setia sama aplikasi lain?\n\nTelegram #TipsHarian #DigitalTips",
+      "items": [
+        {
+          "account": 1,
+          "time": "10:35:57",
+          "code": "DcIFewcjjhG",
+          "delay": 0
+        },
+        {
+          "account": 2,
+          "time": "10:36:24",
+          "code": "DcIFiT8AU_2",
+          "delay": 27
+        },
+        {
+          "account": 0,
+          "time": "10:36:36",
+          "code": "DcIFjqzk8Lg",
+          "delay": 39
+        },
+        {
+          "account": 3,
+          "time": "10:37:04",
+          "code": "DcIFmt8ClMr",
+          "delay": 67
+        },
+        {
+          "account": 4,
+          "time": "10:37:36",
+          "code": "DcIFq7DH4S6",
+          "delay": 99
+        }
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "text": "Lihat foto ini baik-baik — personel TNI berseragam loreng membentuk rantai manusia, memindahkan bantuan satu per satu ke dalam Hercules A-1343 yang siap terbang ke NTT. Di latar belakang, kapal perang KRI juga disiagakan untuk wilayah kepulauan. Respons lintas institusi — TNI, Polri, BNPB, Basarnas — dijalankan bersamaan sejak gempa 15 Agustus. Menurut kamu, bagian mana dari respons ini yang paling penting? Komen di bawah.\n\nJagaIndonesia #NegaraHadirUntukNTT #ResponDarurat",
+      "items": [
+        {
+          "account": 1,
+          "time": "19:17:55",
+          "code": "DcLmA07iSgp",
+          "delay": 0
+        },
+        {
+          "account": 2,
+          "time": "19:18:24",
+          "code": "DcLmEZgjcwl",
+          "delay": 29
+        },
+        {
+          "account": 4,
+          "time": "19:18:25",
+          "code": "DcLmEq_FGeu",
+          "delay": 30
+        },
+        {
+          "account": 3,
+          "time": "19:18:27",
+          "code": "DcLmEoVjhQx",
+          "delay": 32
+        },
+        {
+          "account": 0,
+          "time": "19:18:55",
+          "code": "DcLmIBPDoTC",
+          "delay": 60
+        }
+      ]
+    },
+    {
+      "date": "2026-08-19",
+      "text": "Yang bikin gambar ini penting: pejabat dari Kementerian, BNPB, BUMN, sampai pemda hadir di satu ruangan yang sama — bukan rapat rutin, tapi koordinasi lapangan atas instruksi Presiden Prabowo untuk mempercepat penanganan gempa NTT. Sistem satu komando dipilih supaya bantuan tidak nyasar dan pemulihan tidak molor. Menurut kamu, langkah seperti ini sudah cukup atau perlu ditingkatkan lagi?\n\nJagaIndonesia #NTTBangkit #GempaNTT",
+      "items": [
+        {
+          "account": 1,
+          "time": "15:48:26",
+          "code": "DcNy1SalQB2",
+          "delay": 0
+        },
+        {
+          "account": 2,
+          "time": "15:48:56",
+          "code": "DcNy5AxAZG0",
+          "delay": 30
+        },
+        {
+          "account": 4,
+          "time": "15:48:56",
+          "code": "DcNy5LJEcYd",
+          "delay": 30
+        },
+        {
+          "account": 3,
+          "time": "15:48:57",
+          "code": "DcNy5GyjDAl",
+          "delay": 31
+        },
+        {
+          "account": 0,
+          "time": "15:49:27",
+          "code": "DcNy82kFHTs",
+          "delay": 61
+        }
+      ]
+    },
+    {
+      "date": "2026-08-21",
+      "text": "Yang terlihat di infografis ini bukan sekadar pengumuman, tapi gambaran nyata: tenda merah penuh warga, petugas berseragam biru masih bekerja malam hari, dan sistem koordinasi yang terus berputar. Istana memastikan rencana kunjungan Presiden berjalan paralel dengan operasi bantuan, bukan mendahului atau menundanya. Pemerintah sudah di sana. Bantuan sudah bergerak. Apa yang menurutmu paling krusial dibutuhkan warga NTT saat ini?\n\nJagaIndonesia #NTTBangkitKembali",
+      "items": [
+        {
+          "account": 2,
+          "time": "10:38:33",
+          "code": "DcSY5FnFLCX",
+          "delay": 0
+        },
+        {
+          "account": 4,
+          "time": "10:39:40",
+          "code": "DcSZBWplFwx",
+          "delay": 67
+        },
+        {
+          "account": 3,
+          "time": "10:39:41",
+          "code": "DcSZBMNFO23",
+          "delay": 68
+        },
+        {
+          "account": 1,
+          "time": "10:40:44",
+          "code": "DcSZJH3FZ_C",
+          "delay": 131
+        },
+        {
+          "account": 0,
+          "time": "10:40:46",
+          "code": "DcSZJR_FZ-X",
+          "delay": 133
+        }
+      ]
+    },
+    {
+      "date": "2026-08-22",
+      "text": "Ketua DPD RI secara resmi mengapresiasi langkah pemerintah yang memperjelas karier guru PPPK — status paruh waktu diarahkan jadi penuh waktu, plus ada jalur seleksi PNS yang terbuka. Apresiasi lintas lembaga seperti ini tanda kebijakan ini memang dirasakan dampaknya. Menurut kamu, langkah apa lagi yang perlu dilakukan untuk guru Indonesia?\n\nJagaIndonesia #GuruPastiMasaDepanPasti #PPPK",
+      "items": [
+        {
+          "account": 3,
+          "time": "10:08:03",
+          "code": "DcU6Md6FDe5",
+          "delay": 0
+        },
+        {
+          "account": 1,
+          "time": "10:09:09",
+          "code": "DcU6U0xAkX9",
+          "delay": 66
+        },
+        {
+          "account": 0,
+          "time": "10:10:15",
+          "code": "DcU6cwUDy2t",
+          "delay": 132
+        },
+        {
+          "account": 4,
+          "time": "10:10:17",
+          "code": "DcU6c9MCNzn",
+          "delay": 134
+        },
+        {
+          "account": 2,
+          "time": "10:11:22",
+          "code": "DcU6k_8iqe9",
+          "delay": 199
+        }
+      ]
+    },
+    {
+      "date": "2026-08-23",
+      "text": "12.880 personel gabungan sudah 48 hari di lapangan — bukan angka biasa. Helikopter water bombing mengepung titik api dari atas, sementara petugas di bawah tetap pegang selang di tengah kepulan asap. Modifikasi cuaca juga dijalankan di wilayah yang memenuhi kondisi operasional. Menurut kamu, apa lagi yang bisa kita dukung untuk percepat pemulihan Kalimantan? Tulis di kolom balasan.\n\nJagaIndonesia #KalimantanBebasAsap #Karhutla",
+      "items": [
+        {
+          "account": 1,
+          "time": "13:05:04",
+          "code": "DcXzP6SFK9c",
+          "delay": 0
+        },
+        {
+          "account": 2,
+          "time": "13:07:15",
+          "code": "DcXzgCljjS4",
+          "delay": 131
+        },
+        {
+          "account": 0,
+          "time": "13:08:22",
+          "code": "DcXzoM9iVZJ",
+          "delay": 198
+        },
+        {
+          "account": 3,
+          "time": "13:08:23",
+          "code": "DcXzoR-joiX",
+          "delay": 199
+        },
+        {
+          "account": 4,
+          "time": "13:08:41",
+          "code": "DcXzqczAJKJ",
+          "delay": 217
+        }
+      ]
+    },
+    {
+      "date": "2026-08-24",
+      "text": "Katanya negara nggak hadir buat korban gempa NTT — padahal faktanya 50.000 paket sembako sudah dikirim di hari pertama dan 253 ton logistik tiba dalam 5 hari, semua dari APBN lewat BNPB. Donasi yang dibuka bukan tanda negara lepas tangan, tapi ruang bagi kita yang mau ikut membantu dengan cara sendiri. Kita saling melengkapi, bukan saling menggantikan. Kamu sudah tahu fakta ini?\n\nJagaIndonesia #NegaraHadirUntukNTT #NTTTangguh",
+      "items": [
+        {
+          "account": 4,
+          "time": "14:49:31",
+          "code": "Dcaj_4zCbVg",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "14:50:36",
+          "code": "DcakH1wEW0G",
+          "delay": 65
+        },
+        {
+          "account": 3,
+          "time": "14:51:45",
+          "code": "DcakQKtjAy1",
+          "delay": 134
+        },
+        {
+          "account": 1,
+          "time": "14:52:51",
+          "code": "DcakYWJgPSH",
+          "delay": 200
+        },
+        {
+          "account": 2,
+          "time": "14:53:55",
+          "code": "DcakgJjEmMe",
+          "delay": 264
+        }
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "text": "Mensesneg bicara langsung dari balik deretan mikrofon: tidak ada penunjukan khusus Haji Isam dalam struktur resmi penanganan karhutla pemerintah. Klarifikasi ini penting supaya kita semua tidak salah baca situasi — bantu sukarela itu baik, tapi beda ceritanya dengan memegang mandat resmi negara. Kamu sudah dengar klarifikasi ini sebelumnya? Tulis di kolom reply.\n\nJagaIndonesia #NegaraPegangKendali #Karhutla",
+      "items": [
+        {
+          "account": 0,
+          "time": "15:19:23",
+          "code": "DcdMNi2k7cI",
+          "delay": 0
+        },
+        {
+          "account": 1,
+          "time": "15:19:23",
+          "code": "DcdMNZOjMfB",
+          "delay": 0
+        },
+        {
+          "account": 2,
+          "time": "15:20:29",
+          "code": "DcdMVuagtbN",
+          "delay": 66
+        },
+        {
+          "account": 4,
+          "time": "15:20:30",
+          "code": "DcdMVpuAQ0U",
+          "delay": 67
+        },
+        {
+          "account": 3,
+          "time": "15:21:37",
+          "code": "DcdMduNGE2j",
+          "delay": 134
+        }
+      ]
+    },
+    {
+      "date": "2026-08-26",
+      "text": "Ternyata warga Pati pilih langkah ini: datang langsung ke Senayan. Pada 24 Agustus 2026, perwakilan Forum Komunikasi Rakyat Pati menyampaikan aspirasi mereka di hadapan Pimpinan DPR RI, mulai dari isu keamanan hingga desakan percepatan RUU Perampasan Aset. Dialog terjadi, bukan diabaikan. Menurut kamu, cara ini efektif? Reply di sini.\n\nJagaIndonesia #SuaraDaerahDidengar #RUUPerampasanAset",
+      "items": [
+        {
+          "account": 3,
+          "time": "12:51:27",
+          "code": "DcfgEzTlqY6",
+          "delay": 0
+        },
+        {
+          "account": 0,
+          "time": "12:52:37",
+          "code": "DcfgNh_ihA5",
+          "delay": 70
+        },
+        {
+          "account": 4,
+          "time": "12:53:40",
+          "code": "DcfgU9pgYVZ",
+          "delay": 133
+        },
+        {
+          "account": 1,
+          "time": "12:54:49",
+          "code": "DcfgdcojFGt",
+          "delay": 202
+        },
+        {
+          "account": 2,
+          "time": "12:54:50",
+          "code": "DcfgdmDDEFW",
+          "delay": 203
+        }
+      ]
+    },
+    {
+      "date": "2026-08-27",
+      "text": "Menkop menegaskan: gaji manajer Kopdes ikut standar UMP daerah, bukan Rp16 juta flat yang sempat viral. Acuan lokal ini justru lebih adil karena menyesuaikan kondisi ekonomi tiap daerah, menjaga koperasi tetap sehat secara finansial, dan memastikan pelayanan ekonomi warga desa tidak terganggu. Kalau ada yang masih bingung soal ini, tag mereka di sini biar sama-sama paham.\n\nJagaIndonesia #KopdesSehatDesaKuat #KoperasiDesa",
+      "items": [
+        {
+          "account": 0,
+          "time": "13:04:52",
+          "code": "DciGaQ6AlYw",
+          "delay": 0
+        },
+        {
+          "account": 2,
+          "time": "13:07:04",
+          "code": "DciGqDJkkPg",
+          "delay": 132
+        },
+        {
+          "account": 3,
+          "time": "13:07:06",
+          "code": "DciGqNtAQGQ",
+          "delay": 134
+        },
+        {
+          "account": 4,
+          "time": "13:08:12",
+          "code": "DciGyWwDdMS",
+          "delay": 200
+        },
+        {
+          "account": 1,
+          "time": "13:10:24",
+          "code": "DciHCiwCN1B",
+          "delay": 332
+        }
+      ]
+    }
+  ]
+}
