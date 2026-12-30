@@ -1,4 +1,4 @@
-# Satu Gambar AI, Lima Akun
+# Lima Akun, Satu Gambar AI
 
 **[Buka grafik interaktif](index.html)** di peramban. Pilih **English** untuk tampilan bahasa Inggris. Grafik, teks asli, font, dan foto tertanam dalam satu berkas. Tidak perlu memasang apa pun atau menjalankan server. Hanya tautan ke Threads yang memerlukan internet.
 
