@@ -1,7 +1,7 @@
 'use strict';
 
 const $ = id => document.getElementById(id);
-const { accounts, photo, common, pairs, extent } = JSON.parse($('data').textContent);
+const { accounts, photo, common, pairs } = JSON.parse($('data').textContent);
 const copy = Array.from(document.querySelectorAll('[data-en]'), node => [node, node.textContent]);
 const sum = key => accounts.reduce((n, row) => n + row[key], 0);
 const total = sum('posts');
@@ -36,20 +36,14 @@ function renderSummary() {
   summary.append(tr(' cocok persis dengan teks akun lain di kelompok ini dalam 48 jam.', ' matched another account’s text in this group within 48 hours.'));
   $('commonNote').textContent = tr(`Untuk ${fast} teks, unggahan pertama dan kelima berselang paling lama lima menit.`,
                                   `For ${fast} of these texts, all five accounts posted within five minutes of one another.`);
-  $('scope').textContent = tr(
-    `Arsip memuat ${number(total)} unggahan Threads dari ${date(extent[0])} hingga ${date(extent[1])}, berdasarkan lima berkas profil_threads_json. Sebagian riwayat tidak lengkap. Angka ini tidak mewakili seluruh Threads.`,
-    `The five profil_threads_json histories contain ${number(total)} archived Threads posts from ${date(extent[0])} to ${date(extent[1])}. Some histories are incomplete. This is not a representative sample of Threads.`);
+
 }
 
 function renderPhoto() {
   const score = number(photo.hive);
-  const rows = [...photo.rows].sort((a, b) => a - b).join(', ');
   $('attribution').replaceChildren();
   add($('attribution'), 'b', '', 'Gemini 3');
   add($('attribution'), 'span', '', tr('Skor Hive AI: ', 'Hive AI score: ') + score);
-  $('workbook').textContent = tr(
-    `Pada lembar Threads_Target di 20261226 - Account Analysis.xlsx, baris ${rows} mencantumkan “${photo.flag}”, model “${photo.model}” dan skor Hive AI ${score}. Ini satu foto yang sama, bukan lima deteksi independen.`,
-    `In 20261226 - Account Analysis.xlsx, sheet Threads_Target, rows ${rows} list “${photo.flag}”, model “${photo.model}” and Hive AI score ${score}. This is one shared image, not five independent detections.`);
   $('bytes').textContent = tr(`Kelima berkas di threads_images_1026 identik, masing-masing 640 × 640 piksel dan ${number(photo.bytes)} byte.`,
                               `All five JPEGs in threads_images_1026 match byte for byte. Each measures 640 × 640 pixels and ${number(photo.bytes)} bytes.`);
   $('sha').textContent = photo.sha256;

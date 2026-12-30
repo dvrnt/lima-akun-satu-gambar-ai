@@ -160,7 +160,8 @@ def check_browser():
             counts = page.locator('#roster .fraction').evaluate_all('els => els.map(e=>[e.firstChild.innerText,e.lastChild.innerText])')
             assert counts == [[str(r['matched']), str(r['posts'])] for r in roster]
             page.click('summary')
-            assert 'gemini3' in page.inner_text('#workbook')
+            assert page.inner_text('footer') == 'Sumber: Threads, Tim Investigasi Kompas, Diolah (DIV/SPW).'
+            assert page.locator('.methods h3').count() == 1 and page.locator('.methods p').count() == 2
             for w in WIDTHS:
                 page.set_viewport_size({'width': w, 'height': 824})
                 errors = page.evaluate(GEOMETRY)
