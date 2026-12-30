@@ -64,16 +64,16 @@ def check_kit():
     css = read('design/kit.css')
     assert not re.search(r'#[A-Fa-f0-9]{3,8}\b|\b(?:rgb|hsl)a?\(', css)
     assert set(re.findall(r'var\(--([\w-]+)', css)) <= tokens.keys()
-    assert set('ink paper title body bold reading l s corner soft shadow raised near above duration ease touch icon icon-stroke'.split()) <= tokens.keys()
+    assert set('ink paper title body bold reading l s corner soft shadow raised near above duration ease touch icon icon-weight'.split()) <= tokens.keys()
 
     def luminance(token):
         values = [int(tokens[token][n:n+2], 16) / 255 for n in (1, 3, 5)]
         linear = [c / 12.92 if c <= .04045 else ((c+.055)/1.055)**2.4 for c in values]
         return sum(c*k for c, k in zip(linear, (.2126, .7152, .0722)))
 
-    for fg, bg, floor in [('ink', 'tint', 4.5), ('muted', 'wash', 4.5), ('teal', 'wash', 4.5),
-                          ('orange', 'paper', 4.5), ('link', 'hover', 4.5), ('focus', 'paper', 3),
-                          ('thread', 'paper', 3), ('slate', 'paper', 3)]:
+    for fg, bg, floor in [('ink', 'highlight', 4.5), ('muted', 'paper', 4.5), ('blue', 'paper', 4.5),
+                          ('orange', 'white', 4.5), ('action', 'pale', 4.5), ('focus', 'white', 3),
+                          ('line-shade', 'white', 3), ('edge', 'white', 3)]:
         ratio = (luminance(bg)+.05) / (luminance(fg)+.05)
         assert ratio >= floor, (fg, bg, ratio)
 
@@ -84,6 +84,14 @@ GEOMETRY = '''() => {
   const errors = [];
   if (document.documentElement.scrollWidth > innerWidth) errors.push('overflow');
   if (getComputedStyle(document.querySelector('h1')).fontVariantNumeric.includes('tabular')) errors.push('heading spacing');
+  const sheet = box(document.querySelector('main'));
+  if (sheet.width > 960 || Math.abs(sheet.left + sheet.right - innerWidth) > 1) errors.push('sheet width');
+  const wires = document.querySelector('.threads path');
+  if (box(wires).width) {
+    const start = wires.getPointAtLength(0).matrixTransform(wires.getScreenCTM());
+    const img = box(document.querySelector('#original'));
+    if (Math.hypot(start.x - img.x - img.width/2, start.y - img.y - img.height/2) > img.width/2) errors.push('detached connectors');
+  }
   const bars = select('#roster .bar').map(e => box(e).width);
   if (Math.max(...bars)-Math.min(...bars) > .25) errors.push('unequal posting scales: ' + bars);
   const lines = select('#times .line').map(e => box(e).x);

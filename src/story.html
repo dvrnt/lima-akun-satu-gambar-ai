@@ -11,10 +11,11 @@
 <body>
   <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
     <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
   </svg>
-  <main>
-    <header>
+  <main class="wrap sheet">
+    <header class="heading">
       <div class="heading-row">
         <h1 data-en="One AI Image, Five Accounts">Satu Gambar AI, Lima Akun</h1>
         <button type="button" class="control language" id="language">
@@ -35,7 +36,7 @@
       </div>
       <div class="diagram">
         <svg class="threads" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M0 50 C68 50 44 10 100 10 M0 50 C64 50 56 30 100 30 M0 50H100 M0 50 C64 50 56 70 100 70 M0 50 C68 50 44 90 100 90"/>
+          <path d="M0 24 C68 24 44 10 100 10 M0 24 C64 24 56 30 100 30 M0 24 C64 24 56 50 100 50 M0 24 C68 24 44 70 100 70 M0 24 C68 24 44 90 100 90"/>
         </svg>
         <button class="portrait" type="button" id="inspect" aria-haspopup="dialog" aria-labelledby="inspectTitle">
           <img src="data:image/jpeg;base64,<!--JPEG-->" alt="" width="640" height="640" id="original">
@@ -60,7 +61,7 @@
         <div class="browse">
           <button class="control square back" id="prev" type="button" aria-labelledby="previousTitle"><span class="sr" id="previousTitle" data-en="Previous text">Teks sebelumnya</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
           <label class="sr" for="example" data-en="Choose a shared text by date">Pilih teks bersama berdasarkan tanggal</label>
-          <select id="example" class="control"></select>
+          <span class="range"><select id="example" class="control"></select><svg class="icon" aria-hidden="true"><use href="#down"/></svg></span>
           <button class="control square" id="next" type="button" aria-labelledby="nextTitle"><span id="nextTitle" class="sr" data-en="Next text">Teks berikutnya</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
         </div>
       </div>
@@ -80,7 +81,7 @@
     <section aria-labelledby="pairTitle" class="story">
       <div class="section-head">
         <h2 id="pairTitle" data-en="Compare two accounts">Perbandingan antarakun</h2>
-        <div class="choose"><label for="reference" data-en="Reference account">Akun acuan</label><select class="control" id="reference"></select></div>
+        <div class="choose"><label for="reference" data-en="Reference account">Akun acuan</label><span class="range"><select class="control" id="reference"></select><svg class="icon" aria-hidden="true"><use href="#down"/></svg></span></div>
       </div>
       <p class="explanation" data-en="One shared text can produce many pairs. If one account posts it twice and the other three times, all within 48 hours, that makes six pairs.">Satu teks bisa menghasilkan banyak pasangan. Jika satu akun mengunggahnya dua kali dan akun lain tiga kali dalam rentang 48 jam, ada enam pasangan unggahan.</p>
       <table id="comparison">
@@ -98,7 +99,7 @@
     </section>
 
     <details class="methods">
-      <summary data-en="Sources and methods">Sumber dan metode</summary>
+      <summary><span data-en="Sources and methods">Sumber dan metode</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
       <div class="notes">
         <h3 data-en="Posts, distinct texts and pairs">Unggahan, teks unik, dan pasangan</h3>
         <p data-en="We compare complete texts verbatim, including punctuation, spacing and hashtags. At least 40 characters must remain after excluding hashtags for the length check only. Each post with a match on at least one of the other four accounts within 48 hours counts once in the first chart. The denominator includes all archived posts.">Kami membandingkan seluruh teks secara persis, termasuk tanda baca, spasi, dan tagar. Syaratnya minimal 40 karakter di luar tagar. Grafik pertama menghitung satu kali setiap unggahan yang cocok dengan setidaknya satu dari empat akun lain dalam selang maksimal 48 jam. Pembaginya semua unggahan dalam arsip kelima akun.</p>

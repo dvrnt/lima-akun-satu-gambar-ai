@@ -36,12 +36,12 @@ def rect(x, y, w, h, color):
     add(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{t[color]}"/>')
 
 
-def dot(x, y, r, color='teal'):
+def dot(x, y, r, color='blue'):
     add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{t[color]}"/>')
 
 
-rect(0, 0, 1080, 1350, 'paper')
-text(54, 57, 'Threads   /   Analisis akun', 22, 'teal', 700)
+rect(0, 0, 1080, 1350, 'white')
+text(54, 57, 'Threads   /   Analisis akun', 22, 'blue', 700)
 text(1026, 57, 'Untuk telaah redaksi', 22, 'muted', 700, 'end')
 rect(54, 78, 972, 3, 'ink')
 text(51, 167, 'Satu Gambar AI, Lima Akun', 66, weight=700, display=True)
@@ -54,20 +54,20 @@ text(1026, 326, 'Unggahan cocok / total', 21, 'muted', 700, 'end')
 scale = 240 / max(a['posts'] for a in accounts)
 for row, a in enumerate(sorted(accounts, key=lambda a: -a['posts'])):
     y = 378 + row * 66
-    add(f'<path d="M188 510 C322 510 302 {y} 374 {y}" fill="none" stroke="{t["thread"]}" stroke-width="2.5"/>')
+    add(f'<path d="M188 510 C322 510 302 {y} 374 {y}" fill="none" stroke="{t["line-shade"]}" stroke-width="2.5"/>')
     dot(374, y, 6)
     text(396, y+8, '@'+a['handle'], 23, weight=600)
     rect(660, y-10, round(a['posts']*scale, 2), 20, 'rule')
-    rect(660, y-10, round(a['matched']*scale, 2), 20, 'teal')
+    rect(660, y-10, round(a['matched']*scale, 2), 20, 'blue')
     text(1026, y+8, f'{a["matched"]} / {a["posts"]}', 23, weight=700, anchor='end')
 add('<defs><clipPath id="crop"><circle cx="188" cy="510" r="125"/></clipPath></defs>')
 dot(188, 510, 134)
-dot(188, 510, 131, 'paper')
+dot(188, 510, 131, 'white')
 add(f'<image x="63" y="385" width="250" height="250" clip-path="url(#crop)" xlink:href="data:image/jpeg;base64,{base64.b64encode(jpeg).decode()}"/>')
 add('</g>')
 
-rect(0, 698, 1080, 192, 'tint')
-text(52, 807, f'{matched/total:.1%}'.replace('.', ','), 82, 'teal', 700, display=True)
+rect(0, 698, 1080, 192, 'highlight')
+text(52, 807, f'{matched/total:.1%}'.replace('.', ','), 82, 'blue', 700, display=True)
 text(354, 750, f'{matched:,} dari {total:,} unggahan memuat teks yang sama'.replace(',', '.'), 26, weight=700)
 text(354, 786, 'persis dengan unggahan akun lain dalam kelompok', 26)
 text(354, 822, 'ini dengan selisih waktu paling lama 48 jam.', 26)
@@ -75,8 +75,8 @@ text(354, 862, 'Syarat: sedikitnya 40 karakter di luar tagar.', 22, 'muted')
 
 text(54, 953, f'{len(common)} teks dipakai kelima akun', 40, weight=700, display=True)
 text(54, 998, f'Untuk {fast} teks, selisih unggahan pertama dan terakhir tak lebih dari lima menit.', 25)
-text(54, 1045, '1 Agustus 2026    /    Satu teks, lima unggahan dalam 34 detik (WIB)', 22, 'teal', 700)
-rect(65, 1122, 950, 3, 'thread')
+text(54, 1045, '1 Agustus 2026    /    Satu teks, lima unggahan dalam 34 detik (WIB)', 22, 'blue', 700)
+rect(65, 1122, 950, 3, 'line-shade')
 for n, item in enumerate(event):
     x = round(65 + item['delay'] * 950 / 34)
     anchor = 'start' if n < 2 else 'end'
@@ -84,11 +84,11 @@ for n, item in enumerate(event):
         dot(x, 1123, 8)
     label = item['time'] + '   @' + accounts[item['account']]['handle']
     if n == 2:
-        add(f'<path d="M{x} 1123 l-95 29" stroke="{t["thread"]}" stroke-width="2"/>')
+        add(f'<path d="M{x} 1123 l-95 29" stroke="{t["line-shade"]}" stroke-width="2"/>')
         dot(x, 1123, 8)
         x -= 105
     else:
-        rect(x-1, 1107 if n in (0, 3) else 1123, 2, 16 if n in (0, 3) else 22, 'teal')
+        rect(x-1, 1107 if n in (0, 3) else 1123, 2, 16 if n in (0, 3) else 22, 'blue')
     text(x, 1100 if n in (0, 3) else 1165, label, 21, weight=600, anchor=anchor)
 
 rect(54, 1197, 972, 2, 'ink')
