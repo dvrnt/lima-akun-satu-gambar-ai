@@ -13,7 +13,7 @@ from playwright.sync_api import sync_playwright
 from build import ROOT, build, read
 
 DATA = json.loads(read('data/comparison.json'))
-WIDTHS = (320, 352, 360, 390, 448, 449, 540, 688, 689, 768, 864, 865, 1024, 1025, 1280, 1440, 1920)
+WIDTHS = (320, 352, 360, 390, 480, 481, 540, 600, 601, 768, 800, 801, 1024, 1025, 1280, 1440, 1920)
 
 
 def check_data():
@@ -64,16 +64,16 @@ def check_kit():
     css = read('design/kit.css')
     assert not re.search(r'#[A-Fa-f0-9]{3,8}\b|\b(?:rgb|hsl)a?\(', css)
     assert set(re.findall(r'var\(--([\w-]+)', css)) <= tokens.keys()
-    assert set('ink paper title body bold reading l s corner soft shadow raised near above duration ease touch icon icon-weight'.split()) <= tokens.keys()
+    assert set('ink white track accent secondary title body bold reading l s corner soft shadow raised near above duration ease touch icon icon-weight'.split()) <= tokens.keys()
 
     def luminance(token):
         values = [int(tokens[token][n:n+2], 16) / 255 for n in (1, 3, 5)]
         linear = [c / 12.92 if c <= .04045 else ((c+.055)/1.055)**2.4 for c in values]
         return sum(c*k for c, k in zip(linear, (.2126, .7152, .0722)))
 
-    for fg, bg, floor in [('ink', 'highlight', 4.5), ('muted', 'paper', 4.5), ('blue', 'paper', 4.5),
-                          ('orange', 'white', 4.5), ('action', 'pale', 4.5), ('focus', 'white', 3),
-                          ('line-shade', 'white', 3), ('edge', 'white', 3)]:
+    for fg, bg, floor in [('ink', 'track', 4.5), ('muted', 'track', 4.5), ('accent', 'white', 4.5),
+                          ('action', 'pale', 4.5), ('focus', 'white', 3), ('edge', 'white', 3),
+                          ('edge', 'track', 3), ('accent', 'track', 3)]:
         ratio = (luminance(bg)+.05) / (luminance(fg)+.05)
         assert ratio >= floor, (fg, bg, ratio)
 
@@ -85,12 +85,15 @@ GEOMETRY = '''() => {
   if (document.documentElement.scrollWidth > innerWidth) errors.push('overflow');
   if (getComputedStyle(document.querySelector('h1')).fontVariantNumeric.includes('tabular')) errors.push('heading spacing');
   const sheet = box(document.querySelector('main'));
-  if (sheet.width > 960 || Math.abs(sheet.left + sheet.right - innerWidth) > 1) errors.push('sheet width');
-  const wires = document.querySelector('.threads path');
-  if (box(wires).width) {
-    const start = wires.getPointAtLength(0).matrixTransform(wires.getScreenCTM());
-    const img = box(document.querySelector('#original'));
-    if (Math.hypot(start.x - img.x - img.width/2, start.y - img.y - img.height/2) > img.width/2) errors.push('detached connectors');
+  const phone = innerWidth <= 600;
+  const expected = Math.min(800, innerWidth) - (phone ? 36 : 96);
+  if (Math.abs(sheet.width - expected) > .25 || Math.abs(sheet.left + sheet.right - innerWidth) > 1) errors.push('sheet width');
+  if (getComputedStyle(document.querySelector('h1')).fontSize !== (phone ? '29px' : '39px')) errors.push('title size');
+  const order = select('#roster .matched').map(e => Number(e.firstChild.nodeValue));
+  if (!order.every((count,i) => !i || count <= order[i-1])) errors.push('not sorted');
+  for (const [i,el] of select('#roster .bar').entries()) {
+    const expectedFill = box(el).width * order[i] / 730;
+    if (box(el).height !== 30 || Math.abs(box(el.firstElementChild).width - expectedFill) > .25) errors.push('bar geometry');
   }
   const bars = select('#roster .bar').map(e => box(e).width);
   if (Math.max(...bars)-Math.min(...bars) > .25) errors.push('unequal posting scales: ' + bars);
@@ -100,11 +103,11 @@ GEOMETRY = '''() => {
     const r = box(el);
     if (r.width && (r.left < 0 || r.right > innerWidth+.25 || r.width < 43.9 || r.height < 43.9)) errors.push(el.outerHTML.slice(0,65));
   }
-  for (const el of select('.person .handle, .time-row .handle, #roster .joined, .fraction, #pairs .handle')) {
+  for (const el of select('.person .handle, .time-row .handle, #roster .joined, .matched, #pairs .handle')) {
     const b = box(el);
     if (b.right > innerWidth || b.left < 0 || el.scrollWidth > el.clientWidth+1) errors.push(el.innerText);
   }
-  for (const el of select('#roster li, .time-row')) {
+  for (const el of select('#roster li, #roster .person, #roster .details, .time-row')) {
     const rects = Array.from(el.children, box);
     for (const [i, r] of rects.entries()) for (const s of rects.slice(i+1)) {
       if (Math.min(r.right,s.right) - Math.max(r.left,s.left) > .25 && Math.min(r.bottom,s.bottom) - Math.max(r.top,s.top) > .25) errors.push('row overlap');
@@ -164,8 +167,10 @@ def check_browser():
             assert share in page.inner_text('#summary')
             assert page.locator('#roster li').count() == 5
             assert all('April 2026' in s for s in page.locator('.joined').all_inner_texts())
-            roster = sorted(DATA['accounts'], key=lambda a: -a['posts'])
-            counts = page.locator('#roster .fraction').evaluate_all('els => els.map(e=>[e.firstChild.innerText,e.lastChild.innerText])')
+            roster = sorted(DATA['accounts'], key=lambda a: -a['matched'])
+            assert page.locator('#roster .handle').all_inner_texts() == ['@' + r['handle'] for r in roster]
+            counts = page.locator('#roster li').evaluate_all('''els => els.map(e=>[
+                e.querySelector('.matched').firstChild.nodeValue, e.querySelector('.total .numeric').innerText])''')
             assert counts == [[str(r['matched']), str(r['posts'])] for r in roster]
             page.click('summary')
             assert page.inner_text('footer') == 'Sumber: Threads, Tim Investigasi Kompas, Diolah (DIV/SPW).'

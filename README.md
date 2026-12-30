@@ -4,13 +4,13 @@
 
 **Untuk telaah redaksi.** Nama akun, foto, teks, dan tautan asli ada di berkas ini. Jangan menerbitkannya sebagai daftar akun palsu atau bukti pengelola yang sama.
 
-**Versi cetak:** [PNG 2160 × 2700](infografik.png) · [PDF satu halaman](infografik.pdf) · [SVG yang bisa disunting](infografik.svg). SVG memakai Georgia dan Segoe UI. Untuk tata letak tetap gunakan PNG atau PDF.
+**Versi cetak:** [PNG 2160 × 2700](infografik.png) · [PDF satu halaman](infografik.pdf) · [SVG yang bisa disunting](infografik.svg). SVG menyertakan Lora dan PT Sans. Untuk tata letak tetap gunakan PNG atau PDF.
 
 ## Membaca grafik
 
 - Semua akun bergabung pada **April 2026**. Keterangan *Joined* hanya mencantumkan bulan dan tahun. Angka 1 pada tanggal awal bulan di lembar kerja bukan tanggal registrasi yang terkonfirmasi.
-- Lima berkas JPEG 640 × 640 piksel dalam arsip identik hingga setiap byte. Pilih potret untuk melihat catatan pencahayaan dan latar belakang. Keterangan tentang deteksi SynthID berasal dari laporan pengguna, bukan kolom SynthID pada data Threads atau pengujian baru. Garis menunjukkan pemakaian foto yang sama, bukan hubungan antarpemilik. Foto yang tersimpan tidak menunjukkan kapan foto itu mulai dipakai.
-- **2.262 dari 2.292 unggahan (98,7%)** memiliki teks yang cocok dengan setidaknya satu akun lain dari lima akun ini dalam selang paling lama 48 jam. Batang menunjukkan jumlah, bukan persentase. Bagian bergaris adalah sisa unggahan. Setiap ID hanya dihitung sekali di grafik ini meskipun ada banyak pasangan.
+- Lima berkas JPEG 640 × 640 piksel dalam arsip identik hingga setiap byte. Pilih potret untuk melihat catatan pencahayaan dan latar belakang. Keterangan tentang deteksi SynthID berasal dari laporan pengguna, bukan kolom SynthID pada data Threads atau pengujian baru. Foto yang tersimpan tidak menunjukkan kapan foto itu mulai dipakai.
+- **2.262 dari 2.292 unggahan (98,7%)** memiliki teks yang cocok dengan setidaknya satu akun lain dari lima akun ini dalam selang paling lama 48 jam. Batang menunjukkan jumlah, bukan persentase. Semua batang memakai skala 0 sampai 730. Merah menunjukkan jumlah kecocokan terbanyak dan abu-abu adalah latar skala, bukan jumlah unggahan yang tidak cocok. Setiap ID hanya dihitung sekali di grafik ini meskipun ada banyak pasangan.
 - **32 teks** muncul persis sekali pada setiap akun. Pilih tanggal atau panah untuk membaca teks utuh dan melihat waktunya dalam WIB. Ada dua teks pada 23 Juli. Klik jam untuk membuka tautan asli. Tautan berasal dari arsip, bukan hasil pemeriksaan ketersediaan terkini. Untuk **31 teks pada 30 tanggal**, lima unggahan muncul dalam paling lama lima menit. Satu teks lainnya, 27 Agustus, berselang 332 detik. Contoh awal sesuai dengan poster: 1 Agustus, 09:22:00 sampai 09:22:34 WIB.
 - Ubah **akun acuan** untuk membandingkan setiap pasangan akun. Teks unik menghitung isi yang berbeda. Pasangan unggahan menghitung semua kombinasi dua ID yang memenuhi syarat. Satu teks yang diunggah dua dan tiga kali oleh dua akun dalam 48 jam menghasilkan satu teks unik dan enam pasangan. Jadi, 21.484 pasangan bukan 21.484 unggahan berbeda.
 

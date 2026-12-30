@@ -50,23 +50,21 @@ function renderPhoto() {
 function renderRoster() {
   const max = Math.max(...accounts.map(row => row.posts));
   $('roster').replaceChildren();
-  for (const row of [...accounts].sort((a, b) => b.posts - a.posts)) {
+  for (const row of [...accounts].sort((a, b) => b.matched - a.matched)) {
     const item = add($('roster'), 'li', 'data-line');
     const name = add(item, 'div', 'person');
     add(name, 'b', 'handle', '@' + row.handle);
-    const joined = add(item, 'span', 'joined');
-    add(joined, 'span', 'sr', tr('Bergabung ', 'Joined '));
-    joined.append(date(row.joined + '-01', { month: 'long', year: 'numeric' }));
+    const matched = add(name, 'b', 'numeric matched', number(row.matched));
+    add(matched, 'span', 'sr', tr(' unggahan cocok', ' matched posts'));
     const bar = add(item, 'div', 'bar');
     bar.setAttribute('aria-hidden', 'true');
-    const track = add(bar, 'div', 'stack');
-    track.style.width = `${100 * row.posts / max}%`;
-    add(track, 'div', 'fill').style.width = `${100 * row.matched / row.posts}%`;
-    const count = add(item, 'div', 'numeric fraction');
-    add(count, 'b', '', number(row.matched));
-    add(count, 'span', 'sr', tr(' unggahan cocok dari ', ' matched posts out of '));
-    add(count, 'span', 'slash', ' / ').setAttribute('aria-hidden', 'true');
-    add(count, 'span', '', number(row.posts));
+    add(bar, 'div', 'fill').style.width = (100 * row.matched / max) + '%';
+    const details = add(item, 'div', 'details');
+    const count = add(details, 'span', 'total', tr('dari ', 'of '));
+    add(count, 'span', 'numeric', number(row.posts));
+    count.append(tr(' unggahan', ' posts'));
+    const month = date(row.joined + '-01', { month: 'long', year: 'numeric' });
+    add(details, 'span', 'joined', tr('Bergabung ', 'Joined ') + month);
   }
 }
 

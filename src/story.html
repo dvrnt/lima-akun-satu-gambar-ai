@@ -14,7 +14,7 @@
     <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
   </svg>
-  <main class="wrap sheet">
+  <main>
     <header class="heading">
       <div class="heading-row">
         <h1 data-en="One AI Image, Five Accounts">Satu Gambar AI, Lima Akun</h1>
@@ -28,29 +28,20 @@
 
     <figure aria-labelledby="overviewTitle" class="overview">
       <figcaption class="sr" id="overviewTitle" data-en="Join month and matched posts for each Threads account">Bulan bergabung dan jumlah unggahan yang cocok pada setiap akun Threads</figcaption>
-      <div class="data-line column-labels" aria-hidden="true">
-        <span class="wide-label" data-en="Threads account">Akun Threads</span>
-        <span class="wide-label" data-en="Joined">Bergabung</span>
-        <div class="legend"><span data-en="Matched posts">Teks cocok</span><span data-en="Other posts">Lainnya</span></div>
-        <span class="numeric" data-en="Matched / total">Cocok / total</span>
-      </div>
-      <div class="diagram">
-        <svg class="threads" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M0 24 C68 24 44 10 100 10 M0 24 C64 24 56 30 100 30 M0 24 C64 24 56 50 100 50 M0 24 C68 24 44 70 100 70 M0 24 C68 24 44 90 100 90"/>
-        </svg>
+      <div class="profile">
         <button class="portrait" type="button" id="inspect" aria-haspopup="dialog" aria-labelledby="inspectTitle">
           <img src="data:image/jpeg;base64,<!--JPEG-->" alt="" width="640" height="640" id="original">
           <span id="inspectTitle" class="sr" data-en="Enlarge the shared photo and inspect its source">Perbesar foto dan periksa sumbernya</span>
           <span class="glass"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg></span>
         </button>
+        <div class="evidence">
+          <h3 data-en="AI detection">Deteksi AI</h3>
+          <p id="attribution"></p>
+        </div>
       </div>
+      <p id="summary"></p>
       <ul id="roster"></ul>
-      <div class="evidence">
-        <div class="fact"><h3 data-en="AI detection">Deteksi AI</h3>
-          <p id="attribution"></p></div>
-      </div>
     </figure>
-    <p id="summary"></p>
 
     <section aria-labelledby="commonTitle" class="story">
       <div class="section-head">
@@ -106,7 +97,7 @@
         <p data-en="Each of the 32 texts appears once per account. The timeline spans the first to last posting of that text. Tied timestamps do not establish an order. Original texts are quoted, not fact-checked. Links may no longer be available.">Masing-masing dari 32 teks muncul satu kali di setiap akun. Garis waktu membentang dari unggahan pertama hingga terakhir untuk satu teks. Urutan pada detik yang sama tidak diketahui. Kutipan adalah teks asli, bukan hasil cek fakta. Tautan asli mungkin sudah tidak tersedia.</p>
       </div>
     </details>
-    <footer><p lang="id">Sumber: Threads, Tim Investigasi Kompas, Diolah (DIV/SPW).</p></footer>
+    <footer><p lang="id"><b>Sumber:</b> Threads, Tim Investigasi Kompas, Diolah (DIV/SPW).</p></footer>
   </main>
   <dialog id="photo" aria-labelledby="photoTitle">
     <div class="heading-row">
