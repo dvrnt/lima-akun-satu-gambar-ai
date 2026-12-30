@@ -5,7 +5,7 @@ Lembar untuk telaah redaksi. Seperti grafik seri lain, pembaca langsung melihat 
 | Pekerjaan | Bagian | Pertanyaan | Aksi utama |
 |---|---|---|---|
 | Bandingkan lima akun | Potret dan batang | Apa yang sama dan berapa banyak unggahan yang cocok? | Baca nama, bulan dan angka pada satu baris |
-| Telusuri asal foto | Potret dan bukti | Apa yang terverifikasi dan apa yang hanya tercatat? | Perbesar potret untuk memeriksa berkas dan sumber |
+| Periksa foto | Potret dan bukti | Apa yang tampak dan apa yang dilaporkan? | Perbesar potret untuk melihat rambut dan latar belakang |
 | Bandingkan waktu | Kutipan dan garis waktu | Kapan kelimanya mengunggah teks yang sama? | Pilih salah satu dari 32 teks dan buka tautan waktu |
 | Periksa pengulangan | Tabel per akun | Berapa teks, pasangan unggahan, dan peristiwa bersama? | Pilih akun acuan |
 | Audit hitungan | Sumber dan metode | Apa batas data? | Buka catatan |

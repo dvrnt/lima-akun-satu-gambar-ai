@@ -435,8 +435,6 @@ dialog::backdrop { background-color: var(--ink); opacity: .58; }
 dialog .heading-row { position: sticky; top: 0; background: var(--white); padding: var(--lg) var(--l); border-bottom: var(--hair) solid var(--rule); z-index: var(--near); }
 .inspection { padding: var(--l); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: var(--xl); }
 .inspection img { width: 100%; height: auto; margin: auto; }
-.fingerprint { padding: var(--sm); background: var(--paper); border-radius: var(--corner); }
-code { display: block; font-size: var(--micro); }
 
 @media (max-width: 64rem) {
   .overview { grid-template-columns: 23% minmax(0, 1fr); }
@@ -643,12 +641,12 @@ code { display: block; font-size: var(--micro); }
     <div class="inspection">
       <img id="fullPhoto" alt="" width="640" height="640">
       <div class="notes">
-        <h3 data-en="Verified: one identical JPEG">Terverifikasi: satu JPEG yang sama</h3>
-        <p id="bytes"></p>
-        <p class="fingerprint"><b data-en="Archive SHA-256">SHA-256 arsip</b><code id="sha"></code></p>
-        <h3 data-en="Not verified: the generator">Belum terverifikasi: model pembuat</h3>
-        <p id="record"></p>
-        <p id="mismatch"></p>
+        <h3 data-en="Light on the hair">Pantulan cahaya pada rambut</h3>
+        <p data-en="Notice the bright streaks along the part and on the right side of the photo. The light seems to come from close by, at an angle that appears different from the sunlight in the garden.">Perhatikan kilau di belahan rambut dan di sisi kanan foto. Cahaya seolah datang dari jarak dekat, dengan arah yang tampak berbeda dari sinar matahari di taman.</p>
+        <h3 data-en="Blurred figures in the background">Sosok buram di latar belakang</h3>
+        <p data-en="Compare the sharp batik pattern with the people seated on either side behind the woman. Their faces and outlines are hard to distinguish.">Bandingkan motif batik yang tajam dengan orang-orang yang duduk di kiri dan kanan latar foto. Wajah dan bentuk tubuh mereka tampak samar.</p>
+        <h3 data-en="SynthID watermark">Tanda air SynthID</h3>
+        <p data-en="An image check reportedly detected SynthID in the pixels. Lighting and blur alone do not prove AI use.">Pemeriksaan gambar dilaporkan mendeteksi tanda air SynthID pada piksel foto. Pencahayaan dan latar buram saja tidak membuktikan penggunaan AI.</p>
       </div>
     </div>
   </dialog>
@@ -700,13 +698,6 @@ function renderPhoto() {
   $('attribution').replaceChildren();
   add($('attribution'), 'b', '', 'Gemini 3');
   add($('attribution'), 'span', '', tr('Skor Hive AI: ', 'Hive AI score: ') + score);
-  $('bytes').textContent = tr(`Kelima berkas di threads_images_1026 identik, masing-masing 640 × 640 piksel dan ${number(photo.bytes)} byte.`,
-                              `All five JPEGs in threads_images_1026 match byte for byte. Each measures 640 × 640 pixels and ${number(photo.bytes)} bytes.`);
-  $('sha').textContent = photo.sha256;
-  $('record').textContent = tr(`Account Analysis mencatat “${photo.model}” (Gemini 3) dan skor Hive AI ${score} untuk kelima akun. Catatan itu tidak memuat sidik berkas yang diuji.`,
-                               `Account Analysis lists “${photo.model}” (Gemini 3) and a Hive AI score of ${score} for all five accounts. It does not identify the tested file by hash.`);
-  $('mismatch').textContent = tr(`Sidik berkas F048 di Penelusuran_Sumber_Foto_Profil.xlsx berbeda (${photo.previousHash.slice(0, 12)}…). Sumber asli belum terlacak.`,
-                                 `File F048 in Penelusuran_Sumber_Foto_Profil.xlsx has a different hash (${photo.previousHash.slice(0, 12)}…). The original source remains unknown.`);
   $('fullPhoto').alt = tr('Foto profil bersama: potret berbaju batik di taman.', 'Shared profile photo: a portrait in a batik shirt in a garden.');
 }
 

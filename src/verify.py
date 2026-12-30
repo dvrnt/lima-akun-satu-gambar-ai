@@ -177,7 +177,12 @@ def check_browser():
                     failures.append((language, w, errors))
                 if w in (320, 390, 768, 1280):
                     page.click('#inspect')
-                    assert page.is_visible('dialog') and page.inner_text('#sha') == DATA['photo']['sha256']
+                    assert page.is_visible('dialog')
+                    notes = page.inner_text('#photo .notes').lower()
+                    for term in (('rambut', 'buram', 'dilaporkan') if language == 'id' else ('hair', 'blurred', 'reportedly')):
+                        assert term in notes
+                    assert 'synthid' in notes and not re.search('sha-256|terverifikasi|verified', notes)
+                    assert page.locator('#photo .notes h3').count() == 3
                     assert page.eval_on_selector('dialog', 'e=>e.scrollWidth===e.clientWidth')
                     if w == 320:
                         page.click('dialog button')

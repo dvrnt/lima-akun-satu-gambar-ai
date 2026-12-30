@@ -161,8 +161,6 @@ dialog::backdrop { background-color: var(--ink); opacity: .58; }
 dialog .heading-row { position: sticky; top: 0; background: var(--white); padding: var(--lg) var(--l); border-bottom: var(--hair) solid var(--rule); z-index: var(--near); }
 .inspection { padding: var(--l); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: var(--xl); }
 .inspection img { width: 100%; height: auto; margin: auto; }
-.fingerprint { padding: var(--sm); background: var(--paper); border-radius: var(--corner); }
-code { display: block; font-size: var(--micro); }
 
 @media (max-width: 64rem) {
   .overview { grid-template-columns: 23% minmax(0, 1fr); }

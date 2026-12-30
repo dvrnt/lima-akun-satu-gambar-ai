@@ -44,13 +44,6 @@ function renderPhoto() {
   $('attribution').replaceChildren();
   add($('attribution'), 'b', '', 'Gemini 3');
   add($('attribution'), 'span', '', tr('Skor Hive AI: ', 'Hive AI score: ') + score);
-  $('bytes').textContent = tr(`Kelima berkas di threads_images_1026 identik, masing-masing 640 × 640 piksel dan ${number(photo.bytes)} byte.`,
-                              `All five JPEGs in threads_images_1026 match byte for byte. Each measures 640 × 640 pixels and ${number(photo.bytes)} bytes.`);
-  $('sha').textContent = photo.sha256;
-  $('record').textContent = tr(`Account Analysis mencatat “${photo.model}” (Gemini 3) dan skor Hive AI ${score} untuk kelima akun. Catatan itu tidak memuat sidik berkas yang diuji.`,
-                               `Account Analysis lists “${photo.model}” (Gemini 3) and a Hive AI score of ${score} for all five accounts. It does not identify the tested file by hash.`);
-  $('mismatch').textContent = tr(`Sidik berkas F048 di Penelusuran_Sumber_Foto_Profil.xlsx berbeda (${photo.previousHash.slice(0, 12)}…). Sumber asli belum terlacak.`,
-                                 `File F048 in Penelusuran_Sumber_Foto_Profil.xlsx has a different hash (${photo.previousHash.slice(0, 12)}…). The original source remains unknown.`);
   $('fullPhoto').alt = tr('Foto profil bersama: potret berbaju batik di taman.', 'Shared profile photo: a portrait in a batik shirt in a garden.');
 }
 
